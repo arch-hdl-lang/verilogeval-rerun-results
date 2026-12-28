@@ -1,0 +1,10 @@
+[
+  {
+    "name": "wrong-output",
+    "status": "fail"
+  },
+  {
+    "name": "invalid-syntax",
+    "status": "build_fail"
+  }
+]

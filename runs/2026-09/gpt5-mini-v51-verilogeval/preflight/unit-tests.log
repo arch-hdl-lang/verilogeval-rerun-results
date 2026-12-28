@@ -1,0 +1,16 @@
+test_arch_gate (__main__.AdapterTests.test_arch_gate) ... ok
+test_frozen_prompt (__main__.AdapterTests.test_frozen_prompt) ... ok
+test_repair_cap_and_resume (__main__.AdapterTests.test_repair_cap_and_resume) ... 22:03:02 Prob001_zero attempt 1: fail seeds=fail tokens in/out/cw/cr=1/1/None/0 agent=0s gate=0s tools=0
+22:03:02 Prob001_zero attempt 2: fail seeds=fail tokens in/out/cw/cr=1/1/None/0 agent=0s gate=0s tools=0
+22:03:02 Prob001_zero attempt 3: fail seeds=fail tokens in/out/cw/cr=1/1/None/0 agent=0s gate=0s tools=0
+22:03:02 Prob001_zero attempt 4: fail seeds=fail tokens in/out/cw/cr=1/1/None/0 agent=0s gate=0s tools=0
+22:03:02 Prob001_zero attempt 5: fail seeds=fail tokens in/out/cw/cr=1/1/None/0 agent=0s gate=0s tools=0
+22:03:02 Prob001_zero: done (resume)
+ok
+test_store_repetition_isolation (__main__.AdapterTests.test_store_repetition_isolation) ... ok
+test_transform_logging (__main__.AdapterTests.test_transform_logging) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.210s
+
+OK

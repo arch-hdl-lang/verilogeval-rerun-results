@@ -1,0 +1,17 @@
+#!/usr/bin/env python3
+"""Serialize learning-store writers: hold an exclusive lock on $HOME/.arch/learn/.lock while
+the pinned ARCH 0.72.2 binary runs. Used only as ARCH_BIN inside the Lane A MCP server, whose
+per-run store is otherwise corrupted when two `arch check`/`arch build` processes overlap:
+arch-com's harvest_features() rewrites events.jsonl with a non-atomic truncate+write and no
+lock (see the TASK5 notes; it wiped the user's global store on 2026-09-06 when the gate ran five
+seeds in parallel). The compiler binary itself is unchanged."""
+import fcntl, os, pwd, sys
+# HOME is overridden to the per-run store, so resolve the default binary from the login home, not $HOME.
+real = os.environ.get("ARCH_REAL_BIN", os.path.join(pwd.getpwuid(os.getuid()).pw_dir, ".local/arch-v0.72.2/arch-aarch64-apple-darwin/arch"))
+home = os.environ.get("HOME", "")
+lockdir = os.path.join(home, ".arch", "learn")
+os.makedirs(lockdir, exist_ok=True)
+fd = os.open(os.path.join(lockdir, ".lock"), os.O_CREAT | os.O_RDWR, 0o644)
+fcntl.flock(fd, fcntl.LOCK_EX)
+os.set_inheritable(fd, True)   # Python fds are close-on-exec by default, which would drop the lock at exec
+os.execv(real, [real] + sys.argv[1:])

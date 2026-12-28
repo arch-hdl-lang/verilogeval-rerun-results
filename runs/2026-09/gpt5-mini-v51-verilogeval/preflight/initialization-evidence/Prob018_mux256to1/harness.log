@@ -1,0 +1,13 @@
+Icarus compile:
+
+Icarus run:
+TASK7A_INIT tb.stim1.in=0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+TASK7A_INIT tb.stim1.sel=00000000
+TASK7A_INIT_DONE 2
+VCD info: dumping is suppressed.
+/private/tmp/verilogeval-task7a/upstream/verilog-eval/dataset_spec-to-rtl/Prob018_mux256to1_test.sv:20: $finish called at 10000 (1ps)
+Hint: Output 'out' has no mismatches.
+Hint: Total mismatched samples is 2000 out of 2000 samples
+
+Simulation finished at 10000 ps
+Mismatches: 2000 in 2000 samples

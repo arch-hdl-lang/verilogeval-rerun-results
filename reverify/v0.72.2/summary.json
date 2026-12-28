@@ -1,0 +1,18 @@
+{
+  "arch_version": "0.72.2",
+  "arch_bin": "/Users/shuqingzhao/.local/bin/arch-0.72.2",
+  "final": {
+    "candidates": 156,
+    "build_ok": 156,
+    "pass": 154,
+    "sv_identical": 155,
+    "outcome_changed": []
+  },
+  "all": {
+    "candidates": 170,
+    "build_ok": 170,
+    "pass": 155,
+    "sv_identical": 169,
+    "outcome_changed": []
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "verified": 2558,
+  "exceptions": [
+    {
+      "path": ".gitignore",
+      "historical_sha256": "ec4597fdb5c3271c5e715b9c49f72f1c87a5a7322f1d3539c42a411d1eb2d43f",
+      "current_sha256": "5dbbfecf3ac732fd5b7009d4a886db807643572a84370d4a741d7b8fa2da5b55",
+      "reason": "Archive .gitignore was already changed in committed TASK5 preparation; TASK7A adds generated-file exclusions."
+    }
+  ]
+}

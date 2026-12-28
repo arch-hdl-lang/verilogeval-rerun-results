@@ -1,0 +1,1 @@
+tb.stim1.in=0|tb.in=0

@@ -1,0 +1,1719 @@
+{
+  "kind": "reference-as-candidate controls, not model outcomes",
+  "adapter_sha256": "83317c825634600a927f4250aa94855c988be68a3c0c71b13e1775c5a4b59386",
+  "wall_s": 13.26,
+  "rows": [
+    {
+      "problem": "Prob001_zero",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob002_m2014_q4i",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob003_step_one",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob004_vector2",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob005_notgate",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob006_vectorr",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob007_wire",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob008_m2014_q4h",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob009_popcount3",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob010_mt2015_q4a",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob011_norgate",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob012_xnorgate",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob013_m2014_q4e",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob014_andgate",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob015_vector1",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob016_m2014_q4j",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob017_mux2to1v",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob018_mux256to1",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob019_m2014_q4f",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob020_mt2015_eq2",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob021_mux256to1v",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob022_mux2to1",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob023_vector100r",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob024_hadd",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob025_reduction",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob026_alwaysblock1",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob027_fadd",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob028_m2014_q4a",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob029_m2014_q4g",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob030_popcount255",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob031_dff",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob032_vector0",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob033_ece241_2014_q1c",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob034_dff8",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob035_count1to10",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob036_ringer",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob037_review2015_count1k",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob038_count15",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob039_always_if",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob040_count10",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob041_dff8r",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob042_vector4",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob043_vector5",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob044_vectorgates",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob045_edgedetect2",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob046_dff8p",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob047_dff8ar",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob048_m2014_q4c",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob049_m2014_q4b",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob050_kmap1",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob051_gates4",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob052_gates100",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob053_m2014_q4d",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob054_edgedetect",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob055_conditional",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob056_ece241_2013_q7",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob057_kmap2",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob058_alwaysblock2",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob059_wire4",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob060_m2014_q4k",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob061_2014_q4a",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob062_bugs_mux2",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob063_review2015_shiftcount",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob064_vector3",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob065_7420",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob066_edgecapture",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob067_countslow",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob068_countbcd",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob069_truthtable1",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob070_ece241_2013_q2",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob071_always_casez",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob072_thermostat",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob073_dff16e",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob074_ece241_2014_q4",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob075_counter_2bc",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob076_always_case",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob077_wire_decl",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob078_dualedge",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob079_fsm3onehot",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob080_timer",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob081_7458",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob082_lfsr32",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob083_mt2015_q4b",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob084_ece241_2013_q12",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob085_shift4",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob086_lfsr5",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob087_gates",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob088_ece241_2014_q5b",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob089_ece241_2014_q5a",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob090_circuit1",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob091_2012_q2b",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob092_gatesv100",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob093_ece241_2014_q3",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob094_gatesv",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob095_review2015_fsmshift",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob096_review2015_fsmseq",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob097_mux9to1v",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob098_circuit7",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob099_m2014_q6c",
+      "baseline": "build_fail",
+      "native_adapter": "build_fail",
+      "initialization": null
+    },
+    {
+      "problem": "Prob100_fsm3comb",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob101_circuit4",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob102_circuit3",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob103_circuit2",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob104_mt2015_muxdff",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob105_rotate100",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob106_always_nolatches",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob107_fsm1s",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob108_rule90",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob109_fsm1",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob110_fsm2",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob111_fsm2s",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob112_always_case2",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob113_2012_q1g",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob114_bugs_case",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob115_shift18",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob116_m2014_q3",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob117_circuit9",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob118_history_shift",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob119_fsm3",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob120_fsm3s",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob121_2014_q3bfsm",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob122_kmap4",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob123_bugs_addsubz",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob124_rule110",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob125_kmap3",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob126_circuit6",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob127_lemmings1",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob128_fsm_ps2",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob129_ece241_2013_q8",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob130_circuit5",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob131_mt2015_q4",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob132_always_if2",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob133_2014_q3fsm",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob134_2014_q3c",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob135_m2014_q6b",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob136_m2014_q6",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob137_fsm_serial",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob138_2012_q2fsm",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob139_2013_q2bfsm",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob140_fsm_hdlc",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob141_count_clock",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob142_lemmings2",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob143_fsm_onehot",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob144_conwaylife",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob145_circuit8",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob146_fsm_serialdata",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob147_circuit10",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob148_2013_q2afsm",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob149_ece241_2013_q4",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob150_review2015_fsmonehot",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob151_review2015_fsm",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob152_lemmings3",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob153_gshare",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob154_fsm_ps2data",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob155_lemmings4",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    },
+    {
+      "problem": "Prob156_review2015_fancytimer",
+      "baseline": "pass",
+      "native_adapter": "pass",
+      "initialization": {
+        "method": "archived native-SV stimulus",
+        "input_zero_shim": false,
+        "testbench_modified": false,
+        "approval": "User approved omitting CVDP initialization for all lanes."
+      }
+    }
+  ],
+  "all_match": true
+}

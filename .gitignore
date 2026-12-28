@@ -1,3 +1,19 @@
 .DS_Store
 *.tmp
 
+reverify/*/runs/
+tools/__pycache__/
+
+# TASK5 (runs/2026-09): per-attempt Claude Code transcripts stay local (large)
+runs/2026-09/**/stream.jsonl
+runs/2026-09/**/stderr.txt
+runs/2026-09/**/*.ivvp
+runs/2026-09/**/_aborted-*/
+
+# TASK7A: reproducible local binaries and disposable workers
+__pycache__/
+runs/2026-09/gpt5-mini-v51-verilogeval/frozen-v51/stack/bin/arch
+runs/2026-09/gpt5-mini-v51-verilogeval/workers/
+runs/2026-09/gpt5-mini-v51-verilogeval/preflight/build/
+*.vpi
+*.o
