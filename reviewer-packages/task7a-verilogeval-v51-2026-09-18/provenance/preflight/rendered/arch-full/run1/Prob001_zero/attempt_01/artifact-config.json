@@ -1,0 +1,8 @@
+{
+  "filename": "TopModule.arch",
+  "top": "TopModule",
+  "language": "arch",
+  "compiler": "/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/frozen-v51/stack/bin/arch",
+  "timeout_s": 30,
+  "max_followups": 2
+}

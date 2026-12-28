@@ -1,0 +1,4 @@
+repetition,start_empty,calls,recorded_responses,queries_with_matches,match_occurrences,cases_exposed,initial_cases_exposed,end_events,feature_events,fix_events,global_store_unchanged
+1,True,209,209,194,566,140,136,176,161,15,True
+2,True,231,231,209,624,137,130,175,160,15,True
+3,True,222,222,210,624,138,133,174,161,13,True

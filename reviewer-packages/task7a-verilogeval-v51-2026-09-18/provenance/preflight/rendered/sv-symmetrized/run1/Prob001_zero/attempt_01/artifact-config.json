@@ -1,0 +1,8 @@
+{
+  "filename": "TopModule.sv",
+  "top": "TopModule",
+  "language": "sv",
+  "compiler": "/usr/local/bin/iverilog",
+  "timeout_s": 30,
+  "max_followups": 2
+}

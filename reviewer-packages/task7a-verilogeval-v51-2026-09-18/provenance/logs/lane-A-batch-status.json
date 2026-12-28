@@ -1,0 +1,33 @@
+{
+  "lane": "arch-full",
+  "repetitions": [
+    1,
+    2,
+    3
+  ],
+  "pid": 49526,
+  "started": "2026-09-17T23:37:09-0700",
+  "approval": "Explicit lane A launch approval supplied by coordinator.",
+  "concurrency": "One worker per lane; repetitions serial; other approved lanes may overlap.",
+  "model": "gpt-5-mini-2025-08-07",
+  "effort": "high",
+  "automatic_retries": false,
+  "state": "complete",
+  "completed_repetitions": [
+    1,
+    2,
+    3
+  ],
+  "updated": "2026-09-18T15:54:41-0700",
+  "current_repetition": 3,
+  "argv": [
+    "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+    "/private/tmp/verilogeval-task7a/tools/task7a/concurrent_lane.py",
+    "--lane",
+    "arch-full",
+    "--run",
+    "3",
+    "--approved-lane",
+    "arch-full"
+  ]
+}

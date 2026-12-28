@@ -1,0 +1,28 @@
+{
+  "server": {
+    "name": "arch-hdl",
+    "title": null,
+    "version": "1.26.0",
+    "websiteUrl": null,
+    "icons": null
+  },
+  "tool_count": 19,
+  "tool": "arch_check",
+  "result": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "[OK]\n\ud83d\udcda ARCH learning capture is ON (always-on; errors recorded locally).\n   Data stored locally at: /private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/preflight/build/mcp-smoke/arch-full/run1/learn-home/.arch/learn\n   Nothing is transmitted off-device.\n   Opt out: set ARCH_NO_LEARN=1.  Cap: ARCH_LEARN_MAX_MB (default 100).\n   `arch advise <query>` retrieves similar past errors.\n\nOK: no errors",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structuredContent": {
+      "result": "[OK]\n\ud83d\udcda ARCH learning capture is ON (always-on; errors recorded locally).\n   Data stored locally at: /private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/preflight/build/mcp-smoke/arch-full/run1/learn-home/.arch/learn\n   Nothing is transmitted off-device.\n   Opt out: set ARCH_NO_LEARN=1.  Cap: ARCH_LEARN_MAX_MB (default 100).\n   `arch advise <query>` retrieves similar past errors.\n\nOK: no errors"
+    },
+    "isError": false
+  },
+  "global_store_unchanged": true,
+  "private_home": "/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/preflight/build/mcp-smoke/arch-full/run1/learn-home"
+}

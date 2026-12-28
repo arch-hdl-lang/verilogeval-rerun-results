@@ -1,0 +1,12 @@
+Icarus compile:
+
+Icarus run:
+TASK7A_INIT tb.stim1.in=0
+TASK7A_INIT_DONE 1
+VCD info: dumping is suppressed.
+/private/tmp/verilogeval-task7a/upstream/verilog-eval/dataset_spec-to-rtl/Prob007_wire_test.sv:36: $finish called at 601 (1ps)
+Hint: Output 'out' has no mismatches.
+Hint: Total mismatched samples is 120 out of 120 samples
+
+Simulation finished at 601 ps
+Mismatches: 120 in 120 samples

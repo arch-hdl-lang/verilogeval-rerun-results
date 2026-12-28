@@ -1,0 +1,6 @@
+tb.stim1.a=0|tb.a=0
+tb.stim1.b=0|tb.b=0
+tb.stim1.c=0|tb.c=0
+tb.stim1.d=0|tb.d=0
+tb.stim1.e=0|tb.e=0
+tb.stim1.f=0|tb.f=0

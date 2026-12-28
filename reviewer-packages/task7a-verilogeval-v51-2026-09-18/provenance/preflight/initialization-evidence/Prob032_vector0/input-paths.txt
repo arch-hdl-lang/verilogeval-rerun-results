@@ -1,0 +1,1 @@
+tb.stim1.vec=0|tb.vec=0

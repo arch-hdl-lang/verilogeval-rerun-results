@@ -1,0 +1,3383 @@
+{
+  "kind": "reference-as-candidate controls, not model outcomes",
+  "wall_s": 14.01,
+  "rows": [
+    {
+      "problem": "Prob001_zero",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [],
+        "paths": [],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob002_m2014_q4i",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [],
+        "paths": [],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob003_step_one",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [],
+        "paths": [],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob004_vector2",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob005_notgate",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob006_vectorr",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob007_wire",
+      "baseline": "pass",
+      "with_input_init": "fail",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob008_m2014_q4h",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob009_popcount3",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob010_mt2015_q4a",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "x",
+          "y"
+        ],
+        "paths": [
+          "tb.stim1.x=0|tb.x=0",
+          "tb.stim1.y=0|tb.y=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob011_norgate",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob012_xnorgate",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob013_m2014_q4e",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in1",
+          "in2"
+        ],
+        "paths": [
+          "tb.stim1.in1=0|tb.in1=0",
+          "tb.stim1.in2=0|tb.in2=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob014_andgate",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob015_vector1",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob016_m2014_q4j",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "x",
+          "y"
+        ],
+        "paths": [
+          "tb.stim1.x=0|tb.x=0",
+          "tb.stim1.y=0|tb.y=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob017_mux2to1v",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b",
+          "sel"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0",
+          "tb.stim1.sel=0|tb.sel=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob018_mux256to1",
+      "baseline": "pass",
+      "with_input_init": "fail",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in",
+          "sel"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0",
+          "tb.stim1.sel=0|tb.sel=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob019_m2014_q4f",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in1",
+          "in2"
+        ],
+        "paths": [
+          "tb.stim1.in1=0|tb.in1=0",
+          "tb.stim1.in2=0|tb.in2=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob020_mt2015_eq2",
+      "baseline": "pass",
+      "with_input_init": "fail",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "A",
+          "B"
+        ],
+        "paths": [
+          "tb.stim1.A=0|tb.A=0",
+          "tb.stim1.B=0|tb.B=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob021_mux256to1v",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in",
+          "sel"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0",
+          "tb.stim1.sel=0|tb.sel=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob022_mux2to1",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b",
+          "sel"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0",
+          "tb.stim1.sel=0|tb.sel=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob023_vector100r",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob024_hadd",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob025_reduction",
+      "baseline": "pass",
+      "with_input_init": "fail",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob026_alwaysblock1",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob027_fadd",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b",
+          "cin"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0",
+          "tb.stim1.cin=0|tb.cin=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob028_m2014_q4a",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "d",
+          "ena"
+        ],
+        "paths": [
+          "tb.stim1.d=0|tb.d=0",
+          "tb.stim1.ena=0|tb.ena=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob029_m2014_q4g",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in1",
+          "in2",
+          "in3"
+        ],
+        "paths": [
+          "tb.stim1.in1=0|tb.in1=0",
+          "tb.stim1.in2=0|tb.in2=0",
+          "tb.stim1.in3=0|tb.in3=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob030_popcount255",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob031_dff",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "d"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.d=0|tb.d=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob032_vector0",
+      "baseline": "pass",
+      "with_input_init": "fail",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "vec"
+        ],
+        "paths": [
+          "tb.stim1.vec=0|tb.vec=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob033_ece241_2014_q1c",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob034_dff8",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "d"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.d=0|tb.d=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob035_count1to10",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "reset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.reset=0|tb.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob036_ringer",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "ring",
+          "vibrate_mode"
+        ],
+        "paths": [
+          "tb.stim1.ring=0|tb.ring=0",
+          "tb.stim1.vibrate_mode=0|tb.vibrate_mode=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob037_review2015_count1k",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "reset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.reset=0|tb.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob038_count15",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "reset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.reset=0|tb.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob039_always_if",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b",
+          "sel_b1",
+          "sel_b2"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0",
+          "tb.stim1.sel_b1=0|tb.sel_b1=0",
+          "tb.stim1.sel_b2=0|tb.sel_b2=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob040_count10",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "reset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.reset=0|tb.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob041_dff8r",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "d",
+          "reset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.d=0|tb.d=0",
+          "tb.stim1.reset=0|tb.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob042_vector4",
+      "baseline": "pass",
+      "with_input_init": "fail",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob043_vector5",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0",
+          "tb.stim1.c=0|tb.c=0",
+          "tb.stim1.d=0|tb.d=0",
+          "tb.stim1.e=0|tb.e=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob044_vectorgates",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob045_edgedetect2",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob046_dff8p",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "d",
+          "reset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.d=0|tb.d=0",
+          "tb.stim1.reset=0|tb.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob047_dff8ar",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "d",
+          "areset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.d=0|tb.d=0",
+          "tb.stim1.areset=0|tb.areset=0|tb.stim1.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob048_m2014_q4c",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "d",
+          "r"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.d=0|tb.d=0",
+          "tb.stim1.r=0|tb.r=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob049_m2014_q4b",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "d",
+          "ar"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.d=0|tb.d=0",
+          "tb.stim1.ar=0|tb.ar=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob050_kmap1",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b",
+          "c"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0",
+          "tb.stim1.c=0|tb.c=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob051_gates4",
+      "baseline": "pass",
+      "with_input_init": "fail",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob052_gates100",
+      "baseline": "pass",
+      "with_input_init": "fail",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob053_m2014_q4d",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob054_edgedetect",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob055_conditional",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0",
+          "tb.stim1.c=0|tb.c=0",
+          "tb.stim1.d=0|tb.d=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob056_ece241_2013_q7",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "j",
+          "k"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.j=0|tb.j=0",
+          "tb.stim1.k=0|tb.k=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob057_kmap2",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0",
+          "tb.stim1.c=0|tb.c=0",
+          "tb.stim1.d=0|tb.d=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob058_alwaysblock2",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "a",
+          "b"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob059_wire4",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b",
+          "c"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0",
+          "tb.stim1.c=0|tb.c=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob060_m2014_q4k",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "resetn",
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.resetn=0|tb.resetn=0",
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob061_2014_q4a",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "w",
+          "R",
+          "E",
+          "L"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.w=0|tb.w=0",
+          "tb.stim1.R=0|tb.R=0",
+          "tb.stim1.E=0|tb.E=0",
+          "tb.stim1.L=0|tb.L=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob062_bugs_mux2",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "sel",
+          "a",
+          "b"
+        ],
+        "paths": [
+          "tb.stim1.sel=0|tb.sel=0",
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob063_review2015_shiftcount",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "shift_ena",
+          "count_ena",
+          "data"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.shift_ena=0|tb.shift_ena=0",
+          "tb.stim1.count_ena=0|tb.count_ena=0",
+          "tb.stim1.data=0|tb.data=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob064_vector3",
+      "baseline": "pass",
+      "with_input_init": "fail",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0",
+          "tb.stim1.c=0|tb.c=0",
+          "tb.stim1.d=0|tb.d=0",
+          "tb.stim1.e=0|tb.e=0",
+          "tb.stim1.f=0|tb.f=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob065_7420",
+      "baseline": "pass",
+      "with_input_init": "fail",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "p1a",
+          "p1b",
+          "p1c",
+          "p1d",
+          "p2a",
+          "p2b",
+          "p2c",
+          "p2d"
+        ],
+        "paths": [
+          "tb.stim1.p1a=0|tb.p1a=0",
+          "tb.stim1.p1b=0|tb.p1b=0",
+          "tb.stim1.p1c=0|tb.p1c=0",
+          "tb.stim1.p1d=0|tb.p1d=0",
+          "tb.stim1.p2a=0|tb.p2a=0",
+          "tb.stim1.p2b=0|tb.p2b=0",
+          "tb.stim1.p2c=0|tb.p2c=0",
+          "tb.stim1.p2d=0|tb.p2d=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob066_edgecapture",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "reset",
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.reset=0|tb.reset=0",
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob067_countslow",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "slowena",
+          "reset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.slowena=0|tb.slowena=0",
+          "tb.stim1.reset=0|tb.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob068_countbcd",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "reset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.reset=0|tb.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob069_truthtable1",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "x3",
+          "x2",
+          "x1"
+        ],
+        "paths": [
+          "tb.stim1.x3=0|tb.x3=0",
+          "tb.stim1.x2=0|tb.x2=0",
+          "tb.stim1.x1=0|tb.x1=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob070_ece241_2013_q2",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0",
+          "tb.stim1.c=0|tb.c=0",
+          "tb.stim1.d=0|tb.d=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob071_always_casez",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob072_thermostat",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "mode",
+          "too_cold",
+          "too_hot",
+          "fan_on"
+        ],
+        "paths": [
+          "tb.stim1.mode=0|tb.mode=0",
+          "tb.stim1.too_cold=0|tb.too_cold=0",
+          "tb.stim1.too_hot=0|tb.too_hot=0",
+          "tb.stim1.fan_on=0|tb.fan_on=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob073_dff16e",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "resetn",
+          "byteena",
+          "d"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.resetn=0|tb.resetn=0|tb.stim1.reset=1",
+          "tb.stim1.byteena=0|tb.byteena=0",
+          "tb.stim1.d=0|tb.d=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob074_ece241_2014_q4",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "x"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.x=0|tb.x=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob075_counter_2bc",
+      "baseline": "pass",
+      "with_input_init": "initialization_error",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "areset",
+          "train_valid",
+          "train_taken"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.areset=0|tb.areset=0|tb.stim1.reset=0",
+          "tb.stim1.train_valid=0|tb.train_valid=0",
+          "tb.stim1.train_taken=0|tb.train_taken=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob076_always_case",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "sel",
+          "data0",
+          "data1",
+          "data2",
+          "data3",
+          "data4",
+          "data5"
+        ],
+        "paths": [
+          "tb.stim1.sel=0|tb.sel=0",
+          "tb.stim1.data0=0|tb.data0=0",
+          "tb.stim1.data1=0|tb.data1=0",
+          "tb.stim1.data2=0|tb.data2=0",
+          "tb.stim1.data3=0|tb.data3=0",
+          "tb.stim1.data4=0|tb.data4=0",
+          "tb.stim1.data5=0|tb.data5=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob077_wire_decl",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0",
+          "tb.stim1.c=0|tb.c=0",
+          "tb.stim1.d=0|tb.d=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob078_dualedge",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "d"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.d=0|tb.d=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob079_fsm3onehot",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in",
+          "state"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0",
+          "tb.stim1.state=0|tb.state=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob080_timer",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "load",
+          "data"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.load=0|tb.load=0",
+          "tb.stim1.data=0|tb.data=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob081_7458",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "p1a",
+          "p1b",
+          "p1c",
+          "p1d",
+          "p1e",
+          "p1f",
+          "p2a",
+          "p2b",
+          "p2c",
+          "p2d"
+        ],
+        "paths": [
+          "tb.stim1.p1a=0|tb.p1a=0",
+          "tb.stim1.p1b=0|tb.p1b=0",
+          "tb.stim1.p1c=0|tb.p1c=0",
+          "tb.stim1.p1d=0|tb.p1d=0",
+          "tb.stim1.p1e=0|tb.p1e=0",
+          "tb.stim1.p1f=0|tb.p1f=0",
+          "tb.stim1.p2a=0|tb.p2a=0",
+          "tb.stim1.p2b=0|tb.p2b=0",
+          "tb.stim1.p2c=0|tb.p2c=0",
+          "tb.stim1.p2d=0|tb.p2d=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob082_lfsr32",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "reset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.reset=0|tb.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob083_mt2015_q4b",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "x",
+          "y"
+        ],
+        "paths": [
+          "tb.stim1.x=0|tb.x=0",
+          "tb.stim1.y=0|tb.y=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob084_ece241_2013_q12",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "enable",
+          "S",
+          "A",
+          "B",
+          "C"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.enable=0|tb.enable=0",
+          "tb.stim1.S=0|tb.S=0",
+          "tb.stim1.A=0|tb.A=0",
+          "tb.stim1.B=0|tb.B=0",
+          "tb.stim1.C=0|tb.C=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob085_shift4",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "areset",
+          "load",
+          "ena",
+          "data"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.areset=0|tb.areset=0|tb.stim1.reset=0",
+          "tb.stim1.load=0|tb.load=0",
+          "tb.stim1.ena=0|tb.ena=0",
+          "tb.stim1.data=0|tb.data=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob086_lfsr5",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "reset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.reset=0|tb.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob087_gates",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob088_ece241_2014_q5b",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "areset",
+          "x"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.areset=0|tb.areset=0|tb.stim1.reset=0",
+          "tb.stim1.x=0|tb.x=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob089_ece241_2014_q5a",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "areset",
+          "x"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.areset=0|tb.areset=0|tb.stim1.reset=0",
+          "tb.stim1.x=0|tb.x=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob090_circuit1",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob091_2012_q2b",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "y",
+          "w"
+        ],
+        "paths": [
+          "tb.stim1.y=0|tb.y=0",
+          "tb.stim1.w=0|tb.w=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob092_gatesv100",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob093_ece241_2014_q3",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "c",
+          "d"
+        ],
+        "paths": [
+          "tb.stim1.c=0|tb.c=0",
+          "tb.stim1.d=0|tb.d=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob094_gatesv",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob095_review2015_fsmshift",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "reset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.reset=0|tb.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob096_review2015_fsmseq",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "reset",
+          "data"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.reset=0|tb.reset=0",
+          "tb.stim1.data=0|tb.data=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob097_mux9to1v",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "sel"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0",
+          "tb.stim1.c=0|tb.c=0",
+          "tb.stim1.d=0|tb.d=0",
+          "tb.stim1.e=0|tb.e=0",
+          "tb.stim1.f=0|tb.f=0",
+          "tb.stim1.g=0|tb.g=0",
+          "tb.stim1.h=0|tb.h=0",
+          "tb.stim1.i=0|tb.i=0",
+          "tb.stim1.sel=0|tb.sel=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob098_circuit7",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "a"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.a=0|tb.a=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob099_m2014_q6c",
+      "baseline": "build_fail",
+      "with_input_init": "build_fail",
+      "initialization": null
+    },
+    {
+      "problem": "Prob100_fsm3comb",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in",
+          "state"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0",
+          "tb.stim1.state=0|tb.state=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob101_circuit4",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0",
+          "tb.stim1.c=0|tb.c=0",
+          "tb.stim1.d=0|tb.d=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob102_circuit3",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0",
+          "tb.stim1.c=0|tb.c=0",
+          "tb.stim1.d=0|tb.d=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob103_circuit2",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0",
+          "tb.stim1.c=0|tb.c=0",
+          "tb.stim1.d=0|tb.d=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob104_mt2015_muxdff",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "L",
+          "q_in",
+          "r_in"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.L=0|tb.L=0",
+          "tb.stim1.q_in=0|tb.q_in=0",
+          "tb.stim1.r_in=0|tb.r_in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob105_rotate100",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "load",
+          "ena",
+          "data"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.load=0|tb.load=0",
+          "tb.stim1.ena=0|tb.ena=0",
+          "tb.stim1.data=0|tb.data=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob106_always_nolatches",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "scancode"
+        ],
+        "paths": [
+          "tb.stim1.scancode=0|tb.scancode=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob107_fsm1s",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "in",
+          "reset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.in=0|tb.in=0",
+          "tb.stim1.reset=0|tb.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob108_rule90",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "load",
+          "data"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.load=0|tb.load=0",
+          "tb.stim1.data=0|tb.data=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob109_fsm1",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "in",
+          "areset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.in=0|tb.in=0",
+          "tb.stim1.areset=0|tb.areset=0|tb.stim1.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob110_fsm2",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "j",
+          "k",
+          "areset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.j=0|tb.j=0",
+          "tb.stim1.k=0|tb.k=0",
+          "tb.stim1.areset=0|tb.areset=0|tb.stim1.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob111_fsm2s",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "j",
+          "k",
+          "reset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.j=0|tb.j=0",
+          "tb.stim1.k=0|tb.k=0",
+          "tb.stim1.reset=0|tb.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob112_always_case2",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob113_2012_q1g",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "x"
+        ],
+        "paths": [
+          "tb.stim1.x=0|tb.x=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob114_bugs_case",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "code"
+        ],
+        "paths": [
+          "tb.stim1.code=0|tb.code=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob115_shift18",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "load",
+          "ena",
+          "amount",
+          "data"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.load=0|tb.load=0",
+          "tb.stim1.ena=0|tb.ena=0",
+          "tb.stim1.amount=0|tb.amount=0",
+          "tb.stim1.data=0|tb.data=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob116_m2014_q3",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "x"
+        ],
+        "paths": [
+          "tb.stim1.x=0|tb.x=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob117_circuit9",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "a"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.a=0|tb.a=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob118_history_shift",
+      "baseline": "pass",
+      "with_input_init": "initialization_error",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "areset",
+          "predict_valid",
+          "predict_taken",
+          "train_mispredicted",
+          "train_taken",
+          "train_history"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.areset=0|tb.areset=0|tb.stim1.reset=0",
+          "tb.stim1.predict_valid=0|tb.predict_valid=0",
+          "tb.stim1.predict_taken=0|tb.predict_taken=0",
+          "tb.stim1.train_mispredicted=0|tb.train_mispredicted=0",
+          "tb.stim1.train_taken=0|tb.train_taken=0",
+          "tb.stim1.train_history=0|tb.train_history=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob119_fsm3",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "in",
+          "areset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.in=0|tb.in=0",
+          "tb.stim1.areset=0|tb.areset=0|tb.stim1.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob120_fsm3s",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "in",
+          "reset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.in=0|tb.in=0",
+          "tb.stim1.reset=0|tb.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob121_2014_q3bfsm",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "reset",
+          "x"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.reset=0|tb.reset=0",
+          "tb.stim1.x=0|tb.x=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob122_kmap4",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0",
+          "tb.stim1.c=0|tb.c=0",
+          "tb.stim1.d=0|tb.d=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob123_bugs_addsubz",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "do_sub",
+          "a",
+          "b"
+        ],
+        "paths": [
+          "tb.stim1.do_sub=0|tb.do_sub=0",
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob124_rule110",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "load",
+          "data"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.load=0|tb.load=0",
+          "tb.stim1.data=0|tb.data=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob125_kmap3",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0",
+          "tb.stim1.c=0|tb.c=0",
+          "tb.stim1.d=0|tb.d=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob126_circuit6",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob127_lemmings1",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "areset",
+          "bump_left",
+          "bump_right"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.areset=0|tb.areset=0|tb.stim1.reset=0",
+          "tb.stim1.bump_left=0|tb.bump_left=0",
+          "tb.stim1.bump_right=0|tb.bump_right=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob128_fsm_ps2",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "in",
+          "reset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.in=0|tb.in=0",
+          "tb.stim1.reset=0|tb.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob129_ece241_2013_q8",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "aresetn",
+          "x"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.aresetn=0|tb.aresetn=0|tb.stim1.reset=1",
+          "tb.stim1.x=0|tb.x=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob130_circuit5",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ],
+        "paths": [
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0",
+          "tb.stim1.c=0|tb.c=0",
+          "tb.stim1.d=0|tb.d=0",
+          "tb.stim1.e=0|tb.e=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob131_mt2015_q4",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "x",
+          "y"
+        ],
+        "paths": [
+          "tb.stim1.x=0|tb.x=0",
+          "tb.stim1.y=0|tb.y=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob132_always_if2",
+      "baseline": "pass",
+      "with_input_init": "initialization_error",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "cpu_overheated",
+          "arrived",
+          "gas_tank_empty"
+        ],
+        "paths": [
+          "tb.stim1.cpu_overheated=0|tb.cpu_overheated=0",
+          "tb.stim1.arrived=0|tb.arrived=0",
+          "tb.stim1.gas_tank_empty=0|tb.gas_tank_empty=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob133_2014_q3fsm",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "reset",
+          "s",
+          "w"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.reset=0|tb.reset=0",
+          "tb.stim1.s=0|tb.s=0",
+          "tb.stim1.w=0|tb.w=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob134_2014_q3c",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "x",
+          "y"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.x=0|tb.x=0",
+          "tb.stim1.y=0|tb.y=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob135_m2014_q6b",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "y",
+          "w"
+        ],
+        "paths": [
+          "tb.stim1.y=0|tb.y=0",
+          "tb.stim1.w=0|tb.w=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob136_m2014_q6",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "reset",
+          "w"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.reset=0|tb.reset=0",
+          "tb.stim1.w=0|tb.w=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob137_fsm_serial",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "in",
+          "reset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.in=0|tb.in=0",
+          "tb.stim1.reset=0|tb.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob138_2012_q2fsm",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "reset",
+          "w"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.reset=0|tb.reset=0",
+          "tb.stim1.w=0|tb.w=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob139_2013_q2bfsm",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "resetn",
+          "x",
+          "y"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.resetn=0|tb.resetn=0",
+          "tb.stim1.x=0|tb.x=0",
+          "tb.stim1.y=0|tb.y=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob140_fsm_hdlc",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "reset",
+          "in"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.reset=0|tb.reset=0",
+          "tb.stim1.in=0|tb.in=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob141_count_clock",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "reset",
+          "ena"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.reset=0|tb.reset=0",
+          "tb.stim1.ena=0|tb.ena=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob142_lemmings2",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "areset",
+          "bump_left",
+          "bump_right",
+          "ground"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.areset=0|tb.areset=0|tb.stim1.reset=0",
+          "tb.stim1.bump_left=0|tb.bump_left=0",
+          "tb.stim1.bump_right=0|tb.bump_right=0",
+          "tb.stim1.ground=0|tb.ground=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob143_fsm_onehot",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "in",
+          "state"
+        ],
+        "paths": [
+          "tb.stim1.in=0|tb.in=0",
+          "tb.stim1.state=0|tb.state=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob144_conwaylife",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "load",
+          "data"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.load=0|tb.load=0",
+          "tb.stim1.data=0|tb.data=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob145_circuit8",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clock",
+          "a"
+        ],
+        "paths": [
+          "tb.stim1.clock=0|tb.clock=0",
+          "tb.stim1.a=0|tb.a=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob146_fsm_serialdata",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "in",
+          "reset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.in=0|tb.in=0",
+          "tb.stim1.reset=0|tb.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob147_circuit10",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "a",
+          "b"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.a=0|tb.a=0",
+          "tb.stim1.b=0|tb.b=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob148_2013_q2afsm",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "resetn",
+          "r"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.resetn=0|tb.resetn=0|tb.stim1.reset=1",
+          "tb.stim1.r=0|tb.r=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob149_ece241_2013_q4",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "reset",
+          "s"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.reset=0|tb.reset=0",
+          "tb.stim1.s=0|tb.s=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob150_review2015_fsmonehot",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "d",
+          "done_counting",
+          "ack",
+          "state"
+        ],
+        "paths": [
+          "tb.stim1.d=0|tb.d=0",
+          "tb.stim1.done_counting=0|tb.done_counting=0",
+          "tb.stim1.ack=0|tb.ack=0",
+          "tb.stim1.state=0|tb.state=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob151_review2015_fsm",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "reset",
+          "data",
+          "done_counting",
+          "ack"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.reset=0|tb.reset=0",
+          "tb.stim1.data=0|tb.data=0",
+          "tb.stim1.done_counting=0|tb.done_counting=0",
+          "tb.stim1.ack=0|tb.ack=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob152_lemmings3",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "areset",
+          "bump_left",
+          "bump_right",
+          "ground",
+          "dig"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.areset=0|tb.areset=0|tb.stim1.reset=0",
+          "tb.stim1.bump_left=0|tb.bump_left=0",
+          "tb.stim1.bump_right=0|tb.bump_right=0",
+          "tb.stim1.ground=0|tb.ground=0",
+          "tb.stim1.dig=0|tb.dig=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob153_gshare",
+      "baseline": "pass",
+      "with_input_init": "initialization_error",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "areset",
+          "predict_valid",
+          "predict_pc",
+          "train_valid",
+          "train_taken",
+          "train_mispredicted",
+          "train_history",
+          "train_pc"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.areset=0|tb.areset=0|tb.stim1.reset=0",
+          "tb.stim1.predict_valid=0|tb.predict_valid=0",
+          "tb.stim1.predict_pc=0|tb.predict_pc=0",
+          "tb.stim1.train_valid=0|tb.train_valid=0",
+          "tb.stim1.train_taken=0|tb.train_taken=0",
+          "tb.stim1.train_mispredicted=0|tb.train_mispredicted=0",
+          "tb.stim1.train_history=0|tb.train_history=0",
+          "tb.stim1.train_pc=0|tb.train_pc=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob154_fsm_ps2data",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "in",
+          "reset"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.in=0|tb.in=0",
+          "tb.stim1.reset=0|tb.reset=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob155_lemmings4",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "areset",
+          "bump_left",
+          "bump_right",
+          "ground",
+          "dig"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.areset=0|tb.areset=0|tb.stim1.reset=0",
+          "tb.stim1.bump_left=0|tb.bump_left=0",
+          "tb.stim1.bump_right=0|tb.bump_right=0",
+          "tb.stim1.ground=0|tb.ground=0",
+          "tb.stim1.dig=0|tb.dig=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    },
+    {
+      "problem": "Prob156_review2015_fancytimer",
+      "baseline": "pass",
+      "with_input_init": "pass",
+      "initialization": {
+        "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+        "inputs": [
+          "clk",
+          "reset",
+          "data",
+          "ack"
+        ],
+        "paths": [
+          "tb.stim1.clk=0|tb.clk=0",
+          "tb.stim1.reset=0|tb.reset=0",
+          "tb.stim1.data=0|tb.data=0",
+          "tb.stim1.ack=0|tb.ack=0"
+        ],
+        "reference_initialized_symmetrically": true,
+        "targets": "shared testbench input drivers (variables only)",
+        "testbench_modified": false,
+        "no_force_or_repeated_writes": true
+      }
+    }
+  ],
+  "all_match": false
+}

@@ -1,0 +1,32 @@
+{
+  "argv": [
+    "/Users/shuqingzhao/github/arch-com/mcp/.venv/bin/python3",
+    "/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/frozen-v51/tools/task5_mcp_appserver.py",
+    "--model",
+    "gpt-5-mini-2025-08-07",
+    "--effort",
+    "high",
+    "--record",
+    "/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/preflight/rendered/arch-noretrieval/run1/Prob001_zero/attempt_01"
+  ],
+  "cwd": "/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/preflight/workers/arch-noretrieval",
+  "env": {
+    "HOME": "/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/preflight/workers/arch-noretrieval/.home",
+    "LANG": "C.UTF-8",
+    "LC_ALL": "C.UTF-8",
+    "LOGNAME": "shuqingzhao",
+    "SHELL": "/bin/zsh",
+    "TERM": "dumb",
+    "TMPDIR": "/var/folders/t9/v1b5k29j301gs_lsdrnlvdjw0000gn/T/",
+    "USER": "shuqingzhao",
+    "PATH": "/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/preflight/workers/arch-noretrieval/.sim-bin:/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/frozen-v51/stack/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/Users/shuqingzhao/.local/bin",
+    "ARCH_NO_LEARN": "1",
+    "ARCH_BIN": "/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/frozen-v51/stack/bin/arch",
+    "VVP_DUMPER": "none",
+    "CODEX_HOME": "/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/preflight/workers/arch-noretrieval/.codex",
+    "ZDOTDIR": "/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/preflight/workers/arch-noretrieval/.home",
+    "BASH_ENV": "/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/preflight/workers/arch-noretrieval/.home/.bashrc"
+  },
+  "stdin": "prompt.md",
+  "timeout_s": 1800
+}

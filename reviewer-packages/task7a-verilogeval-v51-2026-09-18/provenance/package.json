@@ -1,0 +1,14 @@
+{
+  "source_worktree": "/private/tmp/verilogeval-task7a",
+  "source_base": "/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval",
+  "git_head": "9d8ef705ce089048fb2bdf6e3221ce06ccc8ec06",
+  "cases": 1404,
+  "attempts": 2112,
+  "archived_gpt55_comparison": "unavailable",
+  "excluded": [
+    "compiler binary",
+    "credentials",
+    "raw streaming logs",
+    "worker sandboxes"
+  ]
+}

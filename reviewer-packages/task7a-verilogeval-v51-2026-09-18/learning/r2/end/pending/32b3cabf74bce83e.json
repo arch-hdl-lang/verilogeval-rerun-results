@@ -1,0 +1,1 @@
+{"ts":"2026-09-18T13:00:58Z","error_code":"parse_error","error_message":"  × unexpected token: expected ;, found y\n   ╭─[TmpTest2.arch:4:5]\n 3 │     x: in UInt<8>\n 4 │     y: out UInt<8>\n   ·     ┬\n   ·     ╰── here\n 5 │   end port\n   ╰────\n","src":"module TmpTest2\n  port\n    x: in UInt<8>\n    y: out UInt<8>\n  end port\n  let y = x\nend module TmpTest2\n"}
