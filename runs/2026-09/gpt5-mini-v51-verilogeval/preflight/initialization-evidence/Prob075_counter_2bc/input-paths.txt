@@ -1,0 +1,4 @@
+tb.stim1.clk=0|tb.clk=0
+tb.stim1.areset=0|tb.areset=0|tb.stim1.reset=0
+tb.stim1.train_valid=0|tb.train_valid=0
+tb.stim1.train_taken=0|tb.train_taken=0

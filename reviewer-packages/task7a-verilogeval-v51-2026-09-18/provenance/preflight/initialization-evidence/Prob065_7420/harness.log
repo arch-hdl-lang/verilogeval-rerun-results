@@ -1,0 +1,20 @@
+Icarus compile:
+
+Icarus run:
+TASK7A_INIT tb.stim1.p1a=0
+TASK7A_INIT tb.stim1.p1b=0
+TASK7A_INIT tb.stim1.p1c=0
+TASK7A_INIT tb.stim1.p1d=0
+TASK7A_INIT tb.stim1.p2a=0
+TASK7A_INIT tb.stim1.p2b=0
+TASK7A_INIT tb.stim1.p2c=0
+TASK7A_INIT tb.stim1.p2d=0
+TASK7A_INIT_DONE 8
+VCD info: dumping is suppressed.
+/private/tmp/verilogeval-task7a/upstream/verilog-eval/dataset_spec-to-rtl/Prob065_7420_test.sv:44: $finish called at 1196 (1ps)
+Hint: Output 'p1y' has no mismatches.
+Hint: Output 'p2y' has no mismatches.
+Hint: Total mismatched samples is 239 out of 239 samples
+
+Simulation finished at 1196 ps
+Mismatches: 239 in 239 samples

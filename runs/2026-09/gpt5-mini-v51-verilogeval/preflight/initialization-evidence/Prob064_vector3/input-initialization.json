@@ -1,0 +1,23 @@
+{
+  "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+  "inputs": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+  ],
+  "paths": [
+    "tb.stim1.a=0|tb.a=0",
+    "tb.stim1.b=0|tb.b=0",
+    "tb.stim1.c=0|tb.c=0",
+    "tb.stim1.d=0|tb.d=0",
+    "tb.stim1.e=0|tb.e=0",
+    "tb.stim1.f=0|tb.f=0"
+  ],
+  "reference_initialized_symmetrically": true,
+  "targets": "shared testbench input drivers (variables only)",
+  "testbench_modified": false,
+  "no_force_or_repeated_writes": true
+}

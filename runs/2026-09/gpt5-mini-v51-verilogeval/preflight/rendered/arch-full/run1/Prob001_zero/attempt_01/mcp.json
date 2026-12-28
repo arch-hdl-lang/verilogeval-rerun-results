@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "arch-hdl-release-v0722": {
+      "command": "/Users/shuqingzhao/github/arch-com/mcp/.venv/bin/python3",
+      "args": [
+        "/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/frozen-v51/stack/arch-v0.72.2/mcp/arch_mcp_server.py"
+      ],
+      "env": {
+        "ARCH_BIN": "/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/arch-a-store",
+        "ARCH_LEARN_HOME": "/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/preflight/rendered/arch-full/run1/learn-home",
+        "ARCH_LEARN_AUDIT": "/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/preflight/rendered/arch-full/run1/store-audit.jsonl",
+        "ARCH_REAL_BIN": "/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/frozen-v51/stack/bin/arch",
+        "ARCH_MCP_WORKSPACE_ROOTS": "/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/preflight/workers/arch-full",
+        "HOME": "/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/preflight/rendered/arch-full/run1/learn-home",
+        "ARCH_NO_LEARN": "0",
+        "PATH": "/private/tmp/verilogeval-task7a/runs/2026-09/gpt5-mini-v51-verilogeval/preflight/workers/arch-full/.sim-bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin",
+        "VVP_DUMPER": "none"
+      }
+    }
+  }
+}

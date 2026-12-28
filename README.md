@@ -1,5 +1,11 @@
 # VerilogEval Rerun Results
 
+## September 2026 three-lane experiment
+
+The [v51 results](runs/2026-09/gpt5-mini-v51-verilogeval/10-results.md) cover 1,404 cases across three lanes and three repetitions. See the [reviewer package](reviewer-packages/README.md) for the complete archive and verification instructions.
+
+## Earlier two-lane rerun
+
 This repository archives a controlled rerun comparing two VerilogEval
 spec-to-RTL lanes:
 

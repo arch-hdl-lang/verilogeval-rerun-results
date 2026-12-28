@@ -1,0 +1,3 @@
+tb.stim1.cpu_overheated=0|tb.cpu_overheated=0
+tb.stim1.arrived=0|tb.arrived=0
+tb.stim1.gas_tank_empty=0|tb.gas_tank_empty=0

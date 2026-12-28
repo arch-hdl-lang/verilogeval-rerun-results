@@ -1,0 +1,30 @@
+{
+  "approved": "User approved launching both A and C, three repetitions each, concurrently with B.",
+  "time": "2026-09-17T23:37:09-0700",
+  "launches": [
+    {
+      "lane": "A",
+      "pid": 49526,
+      "argv": [
+        "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+        "/private/tmp/verilogeval-task7a/tools/task7a/batch_lane_ac.py",
+        "--lane",
+        "arch-full",
+        "--approved-lane",
+        "arch-full"
+      ]
+    },
+    {
+      "lane": "C",
+      "pid": 49527,
+      "argv": [
+        "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+        "/private/tmp/verilogeval-task7a/tools/task7a/batch_lane_ac.py",
+        "--lane",
+        "arch-noretrieval",
+        "--approved-lane",
+        "arch-noretrieval"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+--- archived/Prob144_conwaylife/Prob144_conwaylife.sv
++++ v0.72.0/Prob144_conwaylife/Prob144_conwaylife.sv
+@@ -20,8 +20,9 @@
+ );
+ 
+   function automatic logic NextCell(input logic alive, input logic nw, input logic n, input logic ne, input logic w, input logic e, input logic sw, input logic s, input logic se);
+-    logic [3:0] neighbours = 4'((4'((4'((4'((4'((4'((4'(4'(nw) + 4'(n))) + 4'(ne))) + 4'(w))) + 4'(e))) + 4'(sw))) + 4'(s))) + 4'(se));
+-    return neighbours == 4'd3 || neighbours == 4'd2 && alive;
++    logic [3:0] neighbours;
++    neighbours = 4'((4'((4'((4'((4'((4'((4'(4'(nw) + 4'(n))) + 4'(ne))) + 4'(w))) + 4'(e))) + 4'(sw))) + 4'(s))) + 4'(se));
++    NextCell = neighbours == 4'd3 || neighbours == 4'd2 && alive;
+   endfunction
+   
+   logic [255:0] grid;

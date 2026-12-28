@@ -1,0 +1,25 @@
+{
+  "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+  "inputs": [
+    "clk",
+    "areset",
+    "predict_valid",
+    "predict_taken",
+    "train_mispredicted",
+    "train_taken",
+    "train_history"
+  ],
+  "paths": [
+    "tb.stim1.clk=0|tb.clk=0",
+    "tb.stim1.areset=0|tb.areset=0|tb.stim1.reset=0",
+    "tb.stim1.predict_valid=0|tb.predict_valid=0",
+    "tb.stim1.predict_taken=0|tb.predict_taken=0",
+    "tb.stim1.train_mispredicted=0|tb.train_mispredicted=0",
+    "tb.stim1.train_taken=0|tb.train_taken=0",
+    "tb.stim1.train_history=0|tb.train_history=0"
+  ],
+  "reference_initialized_symmetrically": true,
+  "targets": "shared testbench input drivers (variables only)",
+  "testbench_modified": false,
+  "no_force_or_repeated_writes": true
+}

@@ -1,0 +1,8 @@
+test_all_worker_and_store_paths_disjoint (__main__.ConcurrencyTests.test_all_worker_and_store_paths_disjoint) ... ok
+test_approval_required (__main__.ConcurrencyTests.test_approval_required) ... ok
+test_separate_locks_and_same_lane_exclusion (__main__.ConcurrencyTests.test_separate_locks_and_same_lane_exclusion) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK

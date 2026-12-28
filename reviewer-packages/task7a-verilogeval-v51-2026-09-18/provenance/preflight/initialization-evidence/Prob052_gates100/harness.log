@@ -1,0 +1,14 @@
+Icarus compile:
+
+Icarus run:
+TASK7A_INIT tb.stim1.in=0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+TASK7A_INIT_DONE 1
+VCD info: dumping is suppressed.
+/private/tmp/verilogeval-task7a/upstream/verilog-eval/dataset_spec-to-rtl/Prob052_gates100_test.sv:63: $finish called at 2166 (1ps)
+Hint: Output 'out_and' has no mismatches.
+Hint: Output 'out_or' has no mismatches.
+Hint: Output 'out_xor' has no mismatches.
+Hint: Total mismatched samples is 433 out of 433 samples
+
+Simulation finished at 2166 ps
+Mismatches: 433 in 433 samples

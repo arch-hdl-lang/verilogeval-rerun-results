@@ -1,0 +1,17 @@
+{
+  "method": "cbStartOfSimulation, vpiNoDelay deposit before initial blocks",
+  "inputs": [
+    "cpu_overheated",
+    "arrived",
+    "gas_tank_empty"
+  ],
+  "paths": [
+    "tb.stim1.cpu_overheated=0|tb.cpu_overheated=0",
+    "tb.stim1.arrived=0|tb.arrived=0",
+    "tb.stim1.gas_tank_empty=0|tb.gas_tank_empty=0"
+  ],
+  "reference_initialized_symmetrically": true,
+  "targets": "shared testbench input drivers (variables only)",
+  "testbench_modified": false,
+  "no_force_or_repeated_writes": true
+}

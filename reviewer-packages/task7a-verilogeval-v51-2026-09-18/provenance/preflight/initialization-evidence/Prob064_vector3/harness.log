@@ -1,0 +1,20 @@
+Icarus compile:
+
+Icarus run:
+TASK7A_INIT tb.stim1.a=00000
+TASK7A_INIT tb.stim1.b=00000
+TASK7A_INIT tb.stim1.c=00000
+TASK7A_INIT tb.stim1.d=00000
+TASK7A_INIT tb.stim1.e=00000
+TASK7A_INIT tb.stim1.f=00000
+TASK7A_INIT_DONE 6
+VCD info: dumping is suppressed.
+/private/tmp/verilogeval-task7a/upstream/verilog-eval/dataset_spec-to-rtl/Prob064_vector3_test.sv:44: $finish called at 630 (1ps)
+Hint: Output 'w' has no mismatches.
+Hint: Output 'x' has no mismatches.
+Hint: Output 'y' has no mismatches.
+Hint: Output 'z' has 126 mismatches. First mismatch occurred at time 5.
+Hint: Total mismatched samples is 126 out of 126 samples
+
+Simulation finished at 630 ps
+Mismatches: 126 in 126 samples

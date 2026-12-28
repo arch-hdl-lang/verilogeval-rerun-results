@@ -1,0 +1,663 @@
+lane,repetition,problem,attempt,call,query,matches,returned_matches,error,source
+A,1,Prob001_zero,1,1,"{""query"": ""module constant output zero"", ""feature"": true, ""top"": 3}",0,False,False,raw/A/r1/Prob001_zero/attempt_01/arch_advise.json
+A,1,Prob002_m2014_q4i,1,1,"{""query"": ""module"", ""feature"": true, ""top"": 3}",1,True,False,raw/A/r1/Prob002_m2014_q4i/attempt_01/arch_advise.json
+A,1,Prob003_step_one,1,1,"{""query"": ""module"", ""feature"": true}",2,True,False,raw/A/r1/Prob003_step_one/attempt_01/arch_advise.json
+A,1,Prob004_vector2,1,1,"{""query"": ""reverse byte order"", ""feature"": true}",0,False,False,raw/A/r1/Prob004_vector2/attempt_01/arch_advise.json
+A,1,Prob005_notgate,1,1,"{""query"": ""module"", ""feature"": true}",3,True,False,raw/A/r1/Prob005_notgate/attempt_01/arch_advise.json
+A,1,Prob006_vectorr,1,1,"{""query"": ""module construct"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob006_vectorr/attempt_01/arch_advise.json
+A,1,Prob007_wire,1,1,"{""query"": ""module"", ""feature"": true}",3,True,False,raw/A/r1/Prob007_wire/attempt_01/arch_advise.json
+A,1,Prob008_m2014_q4h,1,1,"{""feature"": true, ""query"": ""module construct""}",3,True,False,raw/A/r1/Prob008_m2014_q4h/attempt_01/arch_advise.json
+A,1,Prob009_popcount3,1,1,"{""query"": ""population count"", ""feature"": true, ""top"": 5}",0,False,False,raw/A/r1/Prob009_popcount3/attempt_01/arch_advise.json
+A,1,Prob009_popcount3,1,2,"{""query"": ""unexpected token out"", ""top"": 5}",0,False,False,raw/A/r1/Prob009_popcount3/attempt_01/arch_advise.json
+A,1,Prob009_popcount3,1,3,"{""query"": ""use 'in' as port name"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r1/Prob009_popcount3/attempt_01/arch_advise.json
+A,1,Prob010_mt2015_q4a,1,1,"{""feature"": true, ""query"": ""boolean xor and boolean function xor and combine z = (x ^ y) & x""}",2,True,False,raw/A/r1/Prob010_mt2015_q4a/attempt_01/arch_advise.json
+A,1,Prob011_norgate,1,1,"{""query"": ""module port"", ""feature"": true}",3,True,False,raw/A/r1/Prob011_norgate/attempt_01/arch_advise.json
+A,1,Prob012_xnorgate,1,1,"{""query"": ""xnor"", ""feature"": true}",0,False,False,raw/A/r1/Prob012_xnorgate/attempt_01/arch_advise.json
+A,1,Prob013_m2014_q4e,1,1,"{""query"": ""nor gate"", ""feature"": true}",3,True,False,raw/A/r1/Prob013_m2014_q4e/attempt_01/arch_advise.json
+A,1,Prob014_andgate,1,1,"{""query"": ""module construct"", ""feature"": true}",3,True,False,raw/A/r1/Prob014_andgate/attempt_01/arch_advise.json
+A,1,Prob015_vector1,1,1,"{""query"": ""module"", ""feature"": true}",3,True,False,raw/A/r1/Prob015_vector1/attempt_01/arch_advise.json
+A,1,Prob016_m2014_q4j,1,1,"{""query"": ""full adder"", ""feature"": true}",0,False,False,raw/A/r1/Prob016_m2014_q4j/attempt_01/arch_advise.json
+A,1,Prob017_mux2to1v,1,1,"{""feature"": true, ""query"": ""multiplexer mux"", ""top"": 5}",0,False,False,raw/A/r1/Prob017_mux2to1v/attempt_01/arch_advise.json
+A,1,Prob018_mux256to1,1,1,"{""query"": ""256-to-1 multiplexer"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r1/Prob018_mux256to1/attempt_01/arch_advise.json
+A,1,Prob019_m2014_q4f,1,1,"{""feature"": true, ""query"": ""module construct""}",3,True,False,raw/A/r1/Prob019_m2014_q4f/attempt_01/arch_advise.json
+A,1,Prob020_mt2015_eq2,1,1,"{""query"": ""module equality compare"", ""feature"": true}",3,True,False,raw/A/r1/Prob020_mt2015_eq2/attempt_01/arch_advise.json
+A,1,Prob021_mux256to1v,1,1,"{""query"": ""port named in"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r1/Prob021_mux256to1v/attempt_01/arch_advise.json
+A,1,Prob022_mux2to1,1,1,"{""query"": ""2-to-1 mux module"", ""feature"": true}",3,True,False,raw/A/r1/Prob022_mux2to1/attempt_01/arch_advise.json
+A,1,Prob023_vector100r,1,1,"{""query"": ""reverse bits"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob023_vector100r/attempt_01/arch_advise.json
+A,1,Prob024_hadd,1,1,"{""feature"": true, ""query"": ""module construct""}",3,True,False,raw/A/r1/Prob024_hadd/attempt_01/arch_advise.json
+A,1,Prob025_reduction,1,1,"{""query"": ""parity module"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob025_reduction/attempt_01/arch_advise.json
+A,1,Prob026_alwaysblock1,1,1,"{""feature"": true, ""query"": ""module comb let Bool""}",3,True,False,raw/A/r1/Prob026_alwaysblock1/attempt_01/arch_advise.json
+A,1,Prob027_fadd,1,1,"{""query"": ""full adder"", ""feature"": true}",2,True,False,raw/A/r1/Prob027_fadd/attempt_01/arch_advise.json
+A,1,Prob029_m2014_q4g,1,1,"{""query"": ""module combinational ports bool let out = expr"", ""feature"": true}",3,True,False,raw/A/r1/Prob029_m2014_q4g/attempt_01/arch_advise.json
+A,1,Prob030_popcount255,1,1,"{""feature"": true, ""query"": ""population count""}",1,True,False,raw/A/r1/Prob030_popcount255/attempt_01/arch_advise.json
+A,1,Prob031_dff,1,1,"{""query"": ""D flip-flop module pipe_reg seq"", ""feature"": true}",3,True,False,raw/A/r1/Prob031_dff/attempt_01/arch_advise.json
+A,1,Prob032_vector0,1,1,"{""query"": ""module vector split outputs o0 o1 o2 outv"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob032_vector0/attempt_01/arch_advise.json
+A,1,Prob033_ece241_2014_q1c,1,1,"{""feature"": true, ""query"": ""signed overflow""}",0,False,False,raw/A/r1/Prob033_ece241_2014_q1c/attempt_01/arch_advise.json
+A,1,Prob034_dff8,1,1,"{""query"": ""dff"", ""feature"": true}",1,True,False,raw/A/r1/Prob034_dff8/attempt_01/arch_advise.json
+A,1,Prob034_dff8,2,1,"{""feature"": true, ""query"": ""pipe_reg init"", ""top"": 5}",0,False,False,raw/A/r1/Prob034_dff8/attempt_02/arch_advise.json
+A,1,Prob035_count1to10,1,1,"{""query"": ""synchronous reset"", ""feature"": true}",1,True,False,raw/A/r1/Prob035_count1to10/attempt_01/arch_advise.json
+A,1,Prob035_count1to10,1,2,"{""query"": ""parse_error""}",1,True,False,raw/A/r1/Prob035_count1to10/attempt_01/arch_advise.json
+A,1,Prob035_count1to10,1,3,"{""query"": ""port name reset reserved""}",1,True,False,raw/A/r1/Prob035_count1to10/attempt_01/arch_advise.json
+A,1,Prob036_ringer,1,1,"{""query"": ""ring vibrate module"", ""feature"": true}",3,True,False,raw/A/r1/Prob036_ringer/attempt_01/arch_advise.json
+A,1,Prob037_review2015_count1k,1,1,"{""query"": ""synchronous reset counter"", ""feature"": true, ""top"": 3}",2,True,False,raw/A/r1/Prob037_review2015_count1k/attempt_01/arch_advise.json
+A,1,Prob038_count15,1,1,"{""feature"": true, ""query"": ""synchronous reset counter module seq""}",3,True,False,raw/A/r1/Prob038_count15/attempt_01/arch_advise.json
+A,1,Prob039_always_if,1,1,"{""query"": ""module comb unique if"", ""feature"": true}",3,True,False,raw/A/r1/Prob039_always_if/attempt_01/arch_advise.json
+A,1,Prob041_dff8r,1,1,"{""query"": ""synchronous reset seq"", ""feature"": true}",3,True,False,raw/A/r1/Prob041_dff8r/attempt_01/arch_advise.json
+A,1,Prob042_vector4,1,1,"{""query"": ""replication operator"", ""feature"": true}",0,False,False,raw/A/r1/Prob042_vector4/attempt_01/arch_advise.json
+A,1,Prob043_vector5,1,1,"{""feature"": true, ""query"": ""xnor equality pairwise comparisons""}",3,True,False,raw/A/r1/Prob043_vector5/attempt_01/arch_advise.json
+A,1,Prob044_vectorgates,1,1,"{""query"": ""bitwise OR logical OR vector NOT concatenation"", ""feature"": true}",3,True,False,raw/A/r1/Prob044_vectorgates/attempt_01/arch_advise.json
+A,1,Prob045_edgedetect2,1,1,"{""feature"": true, ""query"": ""edge detect""}",3,True,False,raw/A/r1/Prob045_edgedetect2/attempt_01/arch_advise.json
+A,1,Prob047_dff8ar,1,1,"{""feature"": true, ""query"": ""D flip-flop asynchronous reset implementation TopModule DFF async reset""}",3,True,False,raw/A/r1/Prob047_dff8ar/attempt_01/arch_advise.json
+A,1,Prob048_m2014_q4c,1,1,"{""query"": ""synchronous reset dff"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob048_m2014_q4c/attempt_01/arch_advise.json
+A,1,Prob049_m2014_q4b,1,1,"{""feature"": true, ""query"": ""d flip flop asynchronous reset module pipe_reg clk ar d q""}",3,True,False,raw/A/r1/Prob049_m2014_q4b/attempt_01/arch_advise.json
+A,1,Prob050_kmap1,1,1,"{""query"": ""combinational module or logic"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob050_kmap1/attempt_01/arch_advise.json
+A,1,Prob051_gates4,1,1,"{""query"": ""module"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob051_gates4/attempt_01/arch_advise.json
+A,1,Prob052_gates100,1,1,"{""query"": ""100-input AND OR XOR"", ""feature"": true}",3,True,False,raw/A/r1/Prob052_gates100/attempt_01/arch_advise.json
+A,1,Prob053_m2014_q4d,1,1,"{""feature"": true, ""query"": ""module seq pipe_reg Clock SysDomain XOR feedback flip-flop""}",3,True,False,raw/A/r1/Prob053_m2014_q4d/attempt_01/arch_advise.json
+A,1,Prob053_m2014_q4d,2,1,"{""query"": ""d flip-flop xor feedback"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob053_m2014_q4d/attempt_02/arch_advise.json
+A,1,Prob055_conditional,1,1,"{""query"": ""min compare unsigned module"", ""feature"": true}",3,True,False,raw/A/r1/Prob055_conditional/attempt_01/arch_advise.json
+A,1,Prob056_ece241_2013_q7,1,1,"{""feature"": true, ""query"": ""JK flip-flop"", ""top"": 3}",3,True,False,raw/A/r1/Prob056_ece241_2013_q7/attempt_01/arch_advise.json
+A,1,Prob057_kmap2,1,1,"{""feature"": true, ""query"": ""karnaugh map boolean minimization""}",2,True,False,raw/A/r1/Prob057_kmap2/attempt_01/arch_advise.json
+A,1,Prob057_kmap2,2,1,"{""query"": ""module combinational boolean Karnaugh map"", ""feature"": true}",3,True,False,raw/A/r1/Prob057_kmap2/attempt_02/arch_advise.json
+A,1,Prob058_alwaysblock2,1,1,"{""query"": ""assign comb seq pipe_reg always_comb always_ff assign statement"", ""feature"": true}",2,True,False,raw/A/r1/Prob058_alwaysblock2/attempt_01/arch_advise.json
+A,1,Prob059_wire4,1,1,"{""query"": ""module"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob059_wire4/attempt_01/arch_advise.json
+A,1,Prob060_m2014_q4k,1,1,"{""query"": ""shift register synchronous reset"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob060_m2014_q4k/attempt_01/arch_advise.json
+A,1,Prob061_2014_q4a,1,1,"{""query"": ""shift register load enable L E w R Q"", ""feature"": true}",3,True,False,raw/A/r1/Prob061_2014_q4a/attempt_01/arch_advise.json
+A,1,Prob062_bugs_mux2,1,1,"{""feature"": true, ""query"": ""module port width mux output vector""}",3,True,False,raw/A/r1/Prob062_bugs_mux2/attempt_01/arch_advise.json
+A,1,Prob062_bugs_mux2,2,1,"{""query"": ""multiplexer"", ""feature"": true}",3,True,False,raw/A/r1/Prob062_bugs_mux2/attempt_02/arch_advise.json
+A,1,Prob062_bugs_mux2,2,2,"{""query"": ""scalar output mux bug"", ""feature"": false}",0,False,False,raw/A/r1/Prob062_bugs_mux2/attempt_02/arch_advise.json
+A,1,Prob062_bugs_mux2,3,1,"{""query"": ""multiplexer"", ""feature"": true}",3,True,False,raw/A/r1/Prob062_bugs_mux2/attempt_03/arch_advise.json
+A,1,Prob062_bugs_mux2,4,1,"{""feature"": true, ""query"": ""multiplexer"", ""top"": 3}",3,True,False,raw/A/r1/Prob062_bugs_mux2/attempt_04/arch_advise.json
+A,1,Prob062_bugs_mux2,5,1,"{""query"": ""multiplexer"", ""feature"": true}",3,True,False,raw/A/r1/Prob062_bugs_mux2/attempt_05/arch_advise.json
+A,1,Prob063_review2015_shiftcount,1,1,"{""query"": ""module seq pipe_reg shift register counter"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob063_review2015_shiftcount/attempt_01/arch_advise.json
+A,1,Prob063_review2015_shiftcount,2,1,"{""feature"": true, ""query"": ""shift counter""}",3,True,False,raw/A/r1/Prob063_review2015_shiftcount/attempt_02/arch_advise.json
+A,1,Prob063_review2015_shiftcount,3,1,"{""query"": ""shift counter"", ""feature"": true}",3,True,False,raw/A/r1/Prob063_review2015_shiftcount/attempt_03/arch_advise.json
+A,1,Prob064_vector3,1,1,"{""feature"": true, ""query"": ""module concat split""}",3,True,False,raw/A/r1/Prob064_vector3/attempt_01/arch_advise.json
+A,1,Prob065_7420,1,1,"{""feature"": true, ""query"": ""7420 4-input NAND""}",3,True,False,raw/A/r1/Prob065_7420/attempt_01/arch_advise.json
+A,1,Prob066_edgecapture,1,1,"{""feature"": true, ""query"": ""let in seq declaration let placement""}",3,True,False,raw/A/r1/Prob066_edgecapture/attempt_01/arch_advise.json
+A,1,Prob066_edgecapture,2,1,"{""query"": ""falling edge capture"", ""feature"": true}",3,True,False,raw/A/r1/Prob066_edgecapture/attempt_02/arch_advise.json
+A,1,Prob067_countslow,1,1,"{""feature"": true, ""query"": ""synchronous reset""}",3,True,False,raw/A/r1/Prob067_countslow/attempt_01/arch_advise.json
+A,1,Prob068_countbcd,2,1,"{""query"": ""bcd counter ena carry combinational registered"", ""feature"": true}",3,True,False,raw/A/r1/Prob068_countbcd/attempt_02/arch_advise.json
+A,1,Prob069_truthtable1,1,1,"{""feature"": true, ""query"": ""combinational truth table module""}",3,True,False,raw/A/r1/Prob069_truthtable1/attempt_01/arch_advise.json
+A,1,Prob069_truthtable1,1,2,"{""query"": ""parse_error"", ""feature"": false}",3,True,False,raw/A/r1/Prob069_truthtable1/attempt_01/arch_advise.json
+A,1,Prob070_ece241_2013_q2,1,1,"{""query"": ""module construct"", ""feature"": true}",3,True,False,raw/A/r1/Prob070_ece241_2013_q2/attempt_01/arch_advise.json
+A,1,Prob070_ece241_2013_q2,2,1,"{""feature"": true, ""query"": ""product-of-sums""}",3,True,False,raw/A/r1/Prob070_ece241_2013_q2/attempt_02/arch_advise.json
+A,1,Prob071_always_casez,1,1,"{""feature"": true, ""query"": ""priority encoder""}",1,True,False,raw/A/r1/Prob071_always_casez/attempt_01/arch_advise.json
+A,1,Prob072_thermostat,1,1,"{""query"": ""module port let out combinational"", ""feature"": true}",3,True,False,raw/A/r1/Prob072_thermostat/attempt_01/arch_advise.json
+A,1,Prob073_dff16e,1,1,"{""query"": ""byteena byte enable dff synchronous reset"", ""feature"": true}",3,True,False,raw/A/r1/Prob073_dff16e/attempt_01/arch_advise.json
+A,1,Prob073_dff16e,2,1,"{""query"": ""dff byteena sync reset"", ""feature"": true}",3,True,False,raw/A/r1/Prob073_dff16e/attempt_02/arch_advise.json
+A,1,Prob074_ece241_2014_q4,1,1,"{""query"": ""flip-flop register D module seq reg reset"", ""feature"": true}",3,True,False,raw/A/r1/Prob074_ece241_2014_q4/attempt_01/arch_advise.json
+A,1,Prob075_counter_2bc,1,1,"{""query"": ""asynchronous reset module reset areset Clock Reset reg reset value"", ""feature"": true}",3,True,False,raw/A/r1/Prob075_counter_2bc/attempt_01/arch_advise.json
+A,1,Prob075_counter_2bc,1,2,"{""query"": ""parse_error areset port Reset"", ""feature"": false}",3,True,False,raw/A/r1/Prob075_counter_2bc/attempt_01/arch_advise.json
+A,1,Prob076_always_case,1,1,"{""query"": ""multiplexer"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob076_always_case/attempt_01/arch_advise.json
+A,1,Prob077_wire_decl,1,1,"{""query"": ""and or not gate"", ""feature"": true}",3,True,False,raw/A/r1/Prob077_wire_decl/attempt_01/arch_advise.json
+A,1,Prob078_dualedge,1,1,"{""feature"": true, ""query"": ""dual-edge flip flop""}",3,True,False,raw/A/r1/Prob078_dualedge/attempt_01/arch_advise.json
+A,1,Prob079_fsm3onehot,1,1,"{""feature"": true, ""query"": ""one-hot FSM next-state combinational logic""}",3,True,False,raw/A/r1/Prob079_fsm3onehot/attempt_01/arch_advise.json
+A,1,Prob080_timer,1,1,"{""feature"": true, ""query"": ""timer down-counter load terminal count 10-bit""}",3,True,False,raw/A/r1/Prob080_timer/attempt_01/arch_advise.json
+A,1,Prob081_7458,1,1,"{""query"": ""AND OR gates 7458 module"", ""feature"": true}",3,True,False,raw/A/r1/Prob081_7458/attempt_01/arch_advise.json
+A,1,Prob082_lfsr32,1,1,"{""query"": ""parse_error"", ""feature"": false}",3,True,False,raw/A/r1/Prob082_lfsr32/attempt_01/arch_advise.json
+A,1,Prob083_mt2015_q4b,1,1,"{""query"": ""equivalence xnor Bool equality"", ""feature"": true}",3,True,False,raw/A/r1/Prob083_mt2015_q4b/attempt_01/arch_advise.json
+A,1,Prob085_shift4,1,1,"{""query"": ""shift register load enable asynchronous reset"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r1/Prob085_shift4/attempt_01/arch_advise.json
+A,1,Prob086_lfsr5,1,1,"{""feature"": true, ""query"": ""Galois LFSR taps 5 3""}",1,True,False,raw/A/r1/Prob086_lfsr5/attempt_01/arch_advise.json
+A,1,Prob086_lfsr5,2,1,"{""feature"": true, ""query"": ""galois lfsr""}",2,True,False,raw/A/r1/Prob086_lfsr5/attempt_02/arch_advise.json
+A,1,Prob087_gates,1,1,"{""feature"": true, ""query"": ""module""}",3,True,False,raw/A/r1/Prob087_gates/attempt_01/arch_advise.json
+A,1,Prob088_ece241_2014_q5b,1,1,"{""query"": ""one_hot fsm"", ""feature"": true}",1,True,False,raw/A/r1/Prob088_ece241_2014_q5b/attempt_01/arch_advise.json
+A,1,Prob089_ece241_2014_q5a,1,1,"{""feature"": true, ""query"": ""fsm""}",3,True,False,raw/A/r1/Prob089_ece241_2014_q5a/attempt_01/arch_advise.json
+A,1,Prob090_circuit1,1,1,"{""query"": ""module combinational"", ""feature"": true}",3,True,False,raw/A/r1/Prob090_circuit1/attempt_01/arch_advise.json
+A,1,Prob091_2012_q2b,1,1,"{""feature"": true, ""query"": ""one-hot next-state""}",3,True,False,raw/A/r1/Prob091_2012_q2b/attempt_01/arch_advise.json
+A,1,Prob092_gatesv100,1,1,"{""query"": ""neighbor left right wraparound"", ""feature"": true}",3,True,False,raw/A/r1/Prob092_gatesv100/attempt_01/arch_advise.json
+A,1,Prob093_ece241_2014_q3,1,1,"{""query"": ""comb wire mux"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r1/Prob093_ece241_2014_q3/attempt_01/arch_advise.json
+A,1,Prob093_ece241_2014_q3,2,1,"{""query"": ""multiplexer"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob093_ece241_2014_q3/attempt_02/arch_advise.json
+A,1,Prob093_ece241_2014_q3,4,1,"{""feature"": true, ""query"": ""multiplexer"", ""top"": 3}",3,True,False,raw/A/r1/Prob093_ece241_2014_q3/attempt_04/arch_advise.json
+A,1,Prob093_ece241_2014_q3,5,1,"{""query"": ""multiplexer"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob093_ece241_2014_q3/attempt_05/arch_advise.json
+A,1,Prob094_gatesv,1,1,"{""query"": ""neighbor left right wrap"", ""feature"": true}",3,True,False,raw/A/r1/Prob094_gatesv/attempt_01/arch_advise.json
+A,1,Prob095_review2015_fsmshift,1,1,"{""query"": ""synchronous reset fsm seq"", ""feature"": true}",3,True,False,raw/A/r1/Prob095_review2015_fsmshift/attempt_01/arch_advise.json
+A,1,Prob096_review2015_fsmseq,1,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r1/Prob096_review2015_fsmseq/attempt_01/arch_advise.json
+A,1,Prob097_mux9to1v,1,1,"{""query"": ""9-to-1 multiplexer"", ""feature"": true}",3,True,False,raw/A/r1/Prob097_mux9to1v/attempt_01/arch_advise.json
+A,1,Prob098_circuit7,1,1,"{""query"": ""pipe_reg usage and seq assignment to output port"", ""feature"": true}",3,True,False,raw/A/r1/Prob098_circuit7/attempt_01/arch_advise.json
+A,1,Prob098_circuit7,2,1,"{""query"": ""pipe_reg latency"", ""feature"": true}",3,True,False,raw/A/r1/Prob098_circuit7/attempt_02/arch_advise.json
+A,1,Prob098_circuit7,3,1,"{""query"": ""two consecutive samples stable detect"", ""feature"": true}",3,True,False,raw/A/r1/Prob098_circuit7/attempt_03/arch_advise.json
+A,1,Prob098_circuit7,4,1,"{""query"": ""reg init uninitialized"", ""feature"": true}",0,False,False,raw/A/r1/Prob098_circuit7/attempt_04/arch_advise.json
+A,1,Prob098_circuit7,5,1,"{""query"": ""stability detect a prev equal two consecutive samples"", ""feature"": true}",3,True,False,raw/A/r1/Prob098_circuit7/attempt_05/arch_advise.json
+A,1,Prob099_m2014_q6c,2,1,"{""query"": ""one-hot next state y[1] y[3]"", ""feature"": true}",3,True,False,raw/A/r1/Prob099_m2014_q6c/attempt_02/arch_advise.json
+A,1,Prob099_m2014_q6c,3,1,"{""feature"": true, ""query"": ""one-hot next-state""}",3,True,False,raw/A/r1/Prob099_m2014_q6c/attempt_03/arch_advise.json
+A,1,Prob099_m2014_q6c,4,1,"{""feature"": true, ""query"": ""one-hot next state""}",3,True,False,raw/A/r1/Prob099_m2014_q6c/attempt_04/arch_advise.json
+A,1,Prob099_m2014_q6c,5,1,"{""query"": ""one-hot next-state"", ""feature"": true}",3,True,False,raw/A/r1/Prob099_m2014_q6c/attempt_05/arch_advise.json
+A,1,Prob102_circuit3,1,1,"{""query"": ""module construct"", ""feature"": true}",3,True,False,raw/A/r1/Prob102_circuit3/attempt_01/arch_advise.json
+A,1,Prob103_circuit2,1,1,"{""feature"": true, ""query"": ""parity xor xnor""}",3,True,False,raw/A/r1/Prob103_circuit2/attempt_01/arch_advise.json
+A,1,Prob103_circuit2,1,2,"{""query"": ""parse_error""}",3,True,False,raw/A/r1/Prob103_circuit2/attempt_01/arch_advise.json
+A,1,Prob104_mt2015_muxdff,1,1,"{""query"": ""module mux flipflop"", ""feature"": true}",3,True,False,raw/A/r1/Prob104_mt2015_muxdff/attempt_01/arch_advise.json
+A,1,Prob105_rotate100,1,1,"{""feature"": true, ""query"": ""rotate left right rotator""}",3,True,False,raw/A/r1/Prob105_rotate100/attempt_01/arch_advise.json
+A,1,Prob106_always_nolatches,1,1,"{""feature"": true, ""query"": ""ps/2 scancode arrow mapping""}",2,True,False,raw/A/r1/Prob106_always_nolatches/attempt_01/arch_advise.json
+A,1,Prob106_always_nolatches,1,2,"{""query"": ""unexpected token expected param port reg seq comb let inst found left""}",3,True,False,raw/A/r1/Prob106_always_nolatches/attempt_01/arch_advise.json
+A,1,Prob107_fsm1s,1,1,"{""query"": ""fsm synchronous reset"", ""feature"": true}",3,True,False,raw/A/r1/Prob107_fsm1s/attempt_01/arch_advise.json
+A,1,Prob108_rule90,1,1,"{""query"": ""rule 90"", ""feature"": true}",0,False,False,raw/A/r1/Prob108_rule90/attempt_01/arch_advise.json
+A,1,Prob108_rule90,1,2,"{""query"": ""parse_error"", ""feature"": false}",3,True,False,raw/A/r1/Prob108_rule90/attempt_01/arch_advise.json
+A,1,Prob109_fsm1,1,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r1/Prob109_fsm1/attempt_01/arch_advise.json
+A,1,Prob109_fsm1,1,2,"{""query"": ""parse_error"", ""feature"": false}",3,True,False,raw/A/r1/Prob109_fsm1/attempt_01/arch_advise.json
+A,1,Prob110_fsm2,1,1,"{""query"": ""fsm moore reset asynchronous default state OFF ON Moore output"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob110_fsm2/attempt_01/arch_advise.json
+A,1,Prob111_fsm2s,1,1,"{""query"": ""fsm synchronous reset"", ""feature"": true}",3,True,False,raw/A/r1/Prob111_fsm2s/attempt_01/arch_advise.json
+A,1,Prob112_always_case2,1,1,"{""query"": ""priority encoder"", ""feature"": true}",3,True,False,raw/A/r1/Prob112_always_case2/attempt_01/arch_advise.json
+A,1,Prob112_always_case2,1,2,"{""query"": ""parse_error"", ""feature"": false}",3,True,False,raw/A/r1/Prob112_always_case2/attempt_01/arch_advise.json
+A,1,Prob113_2012_q1g,1,1,"{""query"": ""module"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r1/Prob113_2012_q1g/attempt_01/arch_advise.json
+A,1,Prob114_bugs_case,1,1,"{""feature"": true, ""query"": ""match unique match""}",1,True,False,raw/A/r1/Prob114_bugs_case/attempt_01/arch_advise.json
+A,1,Prob115_shift18,1,1,"{""query"": ""parse_error"", ""feature"": false}",3,True,False,raw/A/r1/Prob115_shift18/attempt_01/arch_advise.json
+A,1,Prob116_m2014_q3,1,1,"{""query"": ""module match karnaugh"", ""feature"": true}",3,True,False,raw/A/r1/Prob116_m2014_q3/attempt_01/arch_advise.json
+A,1,Prob116_m2014_q3,2,1,"{""query"": ""Karnaugh map kmap boolean"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r1/Prob116_m2014_q3/attempt_02/arch_advise.json
+A,1,Prob117_circuit9,1,1,"{""feature"": true, ""query"": ""module seq counter 3-bit load constant when input a high increment when a low""}",3,True,False,raw/A/r1/Prob117_circuit9/attempt_01/arch_advise.json
+A,1,Prob117_circuit9,2,1,"{""query"": ""pipe_reg"", ""feature"": true, ""top"": 5}",0,False,False,raw/A/r1/Prob117_circuit9/attempt_02/arch_advise.json
+A,1,Prob117_circuit9,5,1,"{""query"": ""sample input falling edge"", ""feature"": true}",3,True,False,raw/A/r1/Prob117_circuit9/attempt_05/arch_advise.json
+A,1,Prob118_history_shift,1,1,"{""query"": ""global history shift register misprediction rollback"", ""feature"": true}",3,True,False,raw/A/r1/Prob118_history_shift/attempt_01/arch_advise.json
+A,1,Prob118_history_shift,1,2,"{""query"": ""unexpected token: expected ;, found ="", ""feature"": false}",3,True,False,raw/A/r1/Prob118_history_shift/attempt_01/arch_advise.json
+A,1,Prob119_fsm3,1,1,"{""query"": ""fsm construct feature"", ""feature"": true}",3,True,False,raw/A/r1/Prob119_fsm3/attempt_01/arch_advise.json
+A,1,Prob120_fsm3s,1,1,"{""feature"": true, ""query"": ""fsm""}",3,True,False,raw/A/r1/Prob120_fsm3s/attempt_01/arch_advise.json
+A,1,Prob121_2014_q3bfsm,1,1,"{""query"": ""fsm synchronous reset state default state reset Sync Reset<Sync> reset convention"", ""feature"": true}",3,True,False,raw/A/r1/Prob121_2014_q3bfsm/attempt_01/arch_advise.json
+A,1,Prob122_kmap4,1,1,"{""query"": ""parity xor"", ""feature"": true}",3,True,False,raw/A/r1/Prob122_kmap4/attempt_01/arch_advise.json
+A,1,Prob123_bugs_addsubz,1,1,"{""query"": ""adder subtractor zero flag"", ""feature"": true}",3,True,False,raw/A/r1/Prob123_bugs_addsubz/attempt_01/arch_advise.json
+A,1,Prob124_rule110,1,1,"{""feature"": true, ""query"": ""Rule 110""}",1,True,False,raw/A/r1/Prob124_rule110/attempt_01/arch_advise.json
+A,1,Prob125_kmap3,1,1,"{""feature"": true, ""query"": ""module combinational""}",3,True,False,raw/A/r1/Prob125_kmap3/attempt_01/arch_advise.json
+A,1,Prob126_circuit6,1,1,"{""query"": ""match"", ""feature"": true, ""top"": 5}",2,True,False,raw/A/r1/Prob126_circuit6/attempt_01/arch_advise.json
+A,1,Prob127_lemmings1,1,1,"{""query"": ""fsm"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob127_lemmings1/attempt_01/arch_advise.json
+A,1,Prob127_lemmings1,2,1,"{""query"": ""fsm lemmings"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r1/Prob127_lemmings1/attempt_02/arch_advise.json
+A,1,Prob128_fsm_ps2,1,1,"{""query"": ""ps/2 message boundary in[3] byte stream"", ""feature"": true}",3,True,False,raw/A/r1/Prob128_fsm_ps2/attempt_01/arch_advise.json
+A,1,Prob129_ece241_2013_q8,1,1,"{""query"": ""fsm async reset aresetn Reset<Async, Low> Mealy \""101\"" sequence detect overlapping"", ""feature"": true}",3,True,False,raw/A/r1/Prob129_ece241_2013_q8/attempt_01/arch_advise.json
+A,1,Prob130_circuit5,1,1,"{""query"": ""match"", ""feature"": true, ""top"": 3}",2,True,False,raw/A/r1/Prob130_circuit5/attempt_01/arch_advise.json
+A,1,Prob131_mt2015_q4,1,1,"{""query"": ""module"", ""feature"": true}",3,True,False,raw/A/r1/Prob131_mt2015_q4/attempt_01/arch_advise.json
+A,1,Prob133_2014_q3fsm,1,1,"{""query"": ""fsm"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob133_2014_q3fsm/attempt_01/arch_advise.json
+A,1,Prob134_2014_q3c,1,1,"{""query"": ""unique match"", ""feature"": true}",2,True,False,raw/A/r1/Prob134_2014_q3c/attempt_01/arch_advise.json
+A,1,Prob135_m2014_q6b,1,1,"{""query"": ""fsm next y1"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob135_m2014_q6b/attempt_01/arch_advise.json
+A,1,Prob135_m2014_q6b,2,1,"{""query"": ""next-state logic y[1] fsm"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob135_m2014_q6b/attempt_02/arch_advise.json
+A,1,Prob136_m2014_q6,3,1,"{""query"": ""unique case"", ""feature"": true, ""top"": 5}",2,True,False,raw/A/r1/Prob136_m2014_q6/attempt_03/arch_advise.json
+A,1,Prob136_m2014_q6,4,1,"{""feature"": true, ""query"": ""fsm""}",3,True,False,raw/A/r1/Prob136_m2014_q6/attempt_04/arch_advise.json
+A,1,Prob136_m2014_q6,5,1,"{""query"": ""fsm moore output timing"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r1/Prob136_m2014_q6/attempt_05/arch_advise.json
+A,1,Prob137_fsm_serial,1,1,"{""query"": ""serial start stop bit fsm"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob137_fsm_serial/attempt_01/arch_advise.json
+A,1,Prob137_fsm_serial,2,1,"{""query"": ""fsm start stop serial"", ""feature"": true}",3,True,False,raw/A/r1/Prob137_fsm_serial/attempt_02/arch_advise.json
+A,1,Prob138_2012_q2fsm,1,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r1/Prob138_2012_q2fsm/attempt_01/arch_advise.json
+A,1,Prob139_2013_q2bfsm,2,1,"{""query"": ""fsm pattern detect x 1 0 1 y two cycles"", ""feature"": true}",3,True,False,raw/A/r1/Prob139_2013_q2bfsm/attempt_02/arch_advise.json
+A,1,Prob139_2013_q2bfsm,3,1,"{""feature"": true, ""query"": ""fsm""}",3,True,False,raw/A/r1/Prob139_2013_q2bfsm/attempt_03/arch_advise.json
+A,1,Prob139_2013_q2bfsm,5,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r1/Prob139_2013_q2bfsm/attempt_05/arch_advise.json
+A,1,Prob140_fsm_hdlc,1,1,"{""query"": ""hdlc bit-stuffing flag disc err fsm"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob140_fsm_hdlc/attempt_01/arch_advise.json
+A,1,Prob140_fsm_hdlc,2,1,"{""query"": ""hdlc bit-stuffing fsm"", ""feature"": true}",3,True,False,raw/A/r1/Prob140_fsm_hdlc/attempt_02/arch_advise.json
+A,1,Prob140_fsm_hdlc,3,1,"{""query"": ""hdlc bit-stuff flag detect fsm"", ""feature"": true}",3,True,False,raw/A/r1/Prob140_fsm_hdlc/attempt_03/arch_advise.json
+A,1,Prob140_fsm_hdlc,4,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r1/Prob140_fsm_hdlc/attempt_04/arch_advise.json
+A,1,Prob140_fsm_hdlc,5,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r1/Prob140_fsm_hdlc/attempt_05/arch_advise.json
+A,1,Prob141_count_clock,1,1,"{""feature"": true, ""query"": ""12-hour clock bcd""}",3,True,False,raw/A/r1/Prob141_count_clock/attempt_01/arch_advise.json
+A,1,Prob142_lemmings2,1,1,"{""query"": ""fsm Moore"", ""feature"": true}",3,True,False,raw/A/r1/Prob142_lemmings2/attempt_01/arch_advise.json
+A,1,Prob143_fsm_onehot,1,1,"{""query"": ""one-hot next_state outputs one-hot combinational"", ""feature"": true}",3,True,False,raw/A/r1/Prob143_fsm_onehot/attempt_01/arch_advise.json
+A,1,Prob144_conwaylife,1,1,"{""feature"": true, ""query"": ""game of life torus generate for 16x16 neighbors""}",3,True,False,raw/A/r1/Prob144_conwaylife/attempt_01/arch_advise.json
+A,1,Prob144_conwaylife,1,2,"{""query"": ""unexpected token generate parse_error""}",3,True,False,raw/A/r1/Prob144_conwaylife/attempt_01/arch_advise.json
+A,1,Prob145_circuit8,1,1,"{""query"": ""parse_error"", ""feature"": false}",3,True,False,raw/A/r1/Prob145_circuit8/attempt_01/arch_advise.json
+A,1,Prob146_fsm_serialdata,1,1,"{""query"": ""serial start stop bit fsm"", ""feature"": true}",3,True,False,raw/A/r1/Prob146_fsm_serialdata/attempt_01/arch_advise.json
+A,1,Prob146_fsm_serialdata,2,1,"{""query"": ""serial start stop fsm bit counter"", ""feature"": true}",3,True,False,raw/A/r1/Prob146_fsm_serialdata/attempt_02/arch_advise.json
+A,1,Prob146_fsm_serialdata,4,1,"{""feature"": true, ""query"": ""fsm serial start stop""}",3,True,False,raw/A/r1/Prob146_fsm_serialdata/attempt_04/arch_advise.json
+A,1,Prob147_circuit10,1,1,"{""query"": ""module seq"", ""feature"": true}",3,True,False,raw/A/r1/Prob147_circuit10/attempt_01/arch_advise.json
+A,1,Prob147_circuit10,2,1,"{""query"": ""xor feedback"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob147_circuit10/attempt_02/arch_advise.json
+A,1,Prob148_2013_q2afsm,1,1,"{""feature"": true, ""query"": ""fsm arbiter priority module state machine""}",3,True,False,raw/A/r1/Prob148_2013_q2afsm/attempt_01/arch_advise.json
+A,1,Prob149_ece241_2013_q4,1,1,"{""query"": ""sensor previous level dfr"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r1/Prob149_ece241_2013_q4/attempt_01/arch_advise.json
+A,1,Prob149_ece241_2013_q4,2,1,"{""feature"": true, ""query"": ""supplemental flow valve dfr level sensors""}",3,True,False,raw/A/r1/Prob149_ece241_2013_q4/attempt_02/arch_advise.json
+A,1,Prob149_ece241_2013_q4,3,1,"{""query"": ""sensor previous level supplemental dfr"", ""feature"": true}",3,True,False,raw/A/r1/Prob149_ece241_2013_q4/attempt_03/arch_advise.json
+A,1,Prob149_ece241_2013_q4,4,1,"{""query"": ""pipe_reg"", ""feature"": true}",0,False,False,raw/A/r1/Prob149_ece241_2013_q4/attempt_04/arch_advise.json
+A,1,Prob150_review2015_fsmonehot,1,1,"{""query"": ""onehot fsm"", ""feature"": true}",3,True,False,raw/A/r1/Prob150_review2015_fsmonehot/attempt_01/arch_advise.json
+A,1,Prob151_review2015_fsm,1,1,"{""query"": ""fsm 1101 shift_ena counting done ack"", ""feature"": true}",3,True,False,raw/A/r1/Prob151_review2015_fsm/attempt_01/arch_advise.json
+A,1,Prob151_review2015_fsm,3,1,"{""feature"": true, ""query"": ""fsm sequence detect 1101 shift_ena 4 cycles""}",3,True,False,raw/A/r1/Prob151_review2015_fsm/attempt_03/arch_advise.json
+A,1,Prob151_review2015_fsm,5,1,"{""query"": ""fsm shift_ena 4 cycles"", ""feature"": true}",3,True,False,raw/A/r1/Prob151_review2015_fsm/attempt_05/arch_advise.json
+A,1,Prob152_lemmings3,1,1,"{""query"": ""fsm seq module match state machine moore falling dig bump precedence"", ""feature"": true}",3,True,False,raw/A/r1/Prob152_lemmings3/attempt_01/arch_advise.json
+A,1,Prob152_lemmings3,2,1,"{""query"": ""lemming bump left right precedence bump handling"", ""feature"": true}",3,True,False,raw/A/r1/Prob152_lemmings3/attempt_02/arch_advise.json
+A,1,Prob154_fsm_ps2data,1,1,"{""query"": ""fsm module pipe_reg done out_bytes feature"", ""feature"": true}",3,True,False,raw/A/r1/Prob154_fsm_ps2data/attempt_01/arch_advise.json
+A,1,Prob155_lemmings4,1,1,"{""query"": ""fsm lemming fall dig splatter bump precedence"", ""feature"": true}",3,True,False,raw/A/r1/Prob155_lemmings4/attempt_01/arch_advise.json
+A,1,Prob155_lemmings4,3,1,"{""query"": ""fall splatter 20 fsm"", ""feature"": false}",3,True,False,raw/A/r1/Prob155_lemmings4/attempt_03/arch_advise.json
+A,1,Prob155_lemmings4,3,2,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r1/Prob155_lemmings4/attempt_03/arch_advise.json
+A,1,Prob156_review2015_fancytimer,1,1,"{""query"": ""fsm timer serial pattern"", ""feature"": true}",3,True,False,raw/A/r1/Prob156_review2015_fancytimer/attempt_01/arch_advise.json
+A,2,Prob001_zero,1,1,"{""query"": ""module"", ""feature"": true, ""top"": 3}",0,False,False,raw/A/r2/Prob001_zero/attempt_01/arch_advise.json
+A,2,Prob001_zero,1,2,"{""query"": ""unexpected token: expected ;, found u"", ""feature"": false, ""top"": 5}",0,False,False,raw/A/r2/Prob001_zero/attempt_01/arch_advise.json
+A,2,Prob002_m2014_q4i,1,1,"{""query"": ""module"", ""feature"": true, ""top"": 3}",1,True,False,raw/A/r2/Prob002_m2014_q4i/attempt_01/arch_advise.json
+A,2,Prob003_step_one,1,1,"{""query"": ""module"", ""feature"": true, ""top"": 3}",2,True,False,raw/A/r2/Prob003_step_one/attempt_01/arch_advise.json
+A,2,Prob003_step_one,1,2,"{""query"": ""1u"", ""feature"": false, ""top"": 3}",0,False,False,raw/A/r2/Prob003_step_one/attempt_01/arch_advise.json
+A,2,Prob004_vector2,1,1,"{""query"": ""byte reverse slice in module ports in[7:0] concat out[31:24] arch module slice"", ""feature"": true}",3,True,False,raw/A/r2/Prob004_vector2/attempt_01/arch_advise.json
+A,2,Prob005_notgate,1,1,"{""query"": ""module"", ""feature"": true}",3,True,False,raw/A/r2/Prob005_notgate/attempt_01/arch_advise.json
+A,2,Prob006_vectorr,1,1,"{""query"": ""bit reverse vector 8"", ""feature"": true}",3,True,False,raw/A/r2/Prob006_vectorr/attempt_01/arch_advise.json
+A,2,Prob007_wire,1,1,"{""query"": ""module"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r2/Prob007_wire/attempt_01/arch_advise.json
+A,2,Prob008_m2014_q4h,1,1,"{""query"": ""module construct"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r2/Prob008_m2014_q4h/attempt_01/arch_advise.json
+A,2,Prob009_popcount3,1,1,"{""query"": ""popcount"", ""feature"": true}",0,False,False,raw/A/r2/Prob009_popcount3/attempt_01/arch_advise.json
+A,2,Prob010_mt2015_q4a,1,1,"{""query"": ""module construct"", ""feature"": true}",3,True,False,raw/A/r2/Prob010_mt2015_q4a/attempt_01/arch_advise.json
+A,2,Prob010_mt2015_q4a,1,2,"{""query"": ""unexpected token expected param port y"", ""feature"": false}",0,False,False,raw/A/r2/Prob010_mt2015_q4a/attempt_01/arch_advise.json
+A,2,Prob011_norgate,1,1,"{""feature"": true, ""query"": ""module""}",3,True,False,raw/A/r2/Prob011_norgate/attempt_01/arch_advise.json
+A,2,Prob012_xnorgate,1,1,"{""feature"": true, ""query"": ""xnor"", ""top"": 3}",0,False,False,raw/A/r2/Prob012_xnorgate/attempt_01/arch_advise.json
+A,2,Prob013_m2014_q4e,1,1,"{""query"": ""2-input NOR module"", ""feature"": true}",3,True,False,raw/A/r2/Prob013_m2014_q4e/attempt_01/arch_advise.json
+A,2,Prob013_m2014_q4e,1,2,"{""query"": ""unexpected token found in2 port""}",0,False,False,raw/A/r2/Prob013_m2014_q4e/attempt_01/arch_advise.json
+A,2,Prob014_andgate,1,1,"{""query"": ""and gate module"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r2/Prob014_andgate/attempt_01/arch_advise.json
+A,2,Prob015_vector1,1,1,"{""query"": ""module"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r2/Prob015_vector1/attempt_01/arch_advise.json
+A,2,Prob015_vector1,2,1,"{""query"": ""port name in reserved keyword module in as port"", ""feature"": true}",3,True,False,raw/A/r2/Prob015_vector1/attempt_02/arch_advise.json
+A,2,Prob016_m2014_q4j,1,1,"{""query"": ""full adder"", ""feature"": true}",0,False,False,raw/A/r2/Prob016_m2014_q4j/attempt_01/arch_advise.json
+A,2,Prob017_mux2to1v,1,1,"{""query"": ""module mux"", ""feature"": true}",3,True,False,raw/A/r2/Prob017_mux2to1v/attempt_01/arch_advise.json
+A,2,Prob018_mux256to1,1,1,"{""query"": ""multiplexer 256-to-1 bit-select variable index"", ""feature"": true}",3,True,False,raw/A/r2/Prob018_mux256to1/attempt_01/arch_advise.json
+A,2,Prob019_m2014_q4f,1,1,"{""feature"": true, ""query"": ""module AND bubble invert in2 gate""}",3,True,False,raw/A/r2/Prob019_m2014_q4f/attempt_01/arch_advise.json
+A,2,Prob020_mt2015_eq2,1,1,"{""query"": ""module"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r2/Prob020_mt2015_eq2/attempt_01/arch_advise.json
+A,2,Prob021_mux256to1v,1,1,"{""query"": ""module part-select variable part-select in[start +: 4] indexing width"", ""feature"": true}",3,True,False,raw/A/r2/Prob021_mux256to1v/attempt_01/arch_advise.json
+A,2,Prob022_mux2to1,1,1,"{""query"": ""module mux 2-to-1"", ""feature"": true}",3,True,False,raw/A/r2/Prob022_mux2to1/attempt_01/arch_advise.json
+A,2,Prob024_hadd,1,1,"{""feature"": true, ""query"": ""half adder module""}",3,True,False,raw/A/r2/Prob024_hadd/attempt_01/arch_advise.json
+A,2,Prob025_reduction,1,1,"{""query"": ""parity"", ""feature"": true, ""top"": 3}",0,False,False,raw/A/r2/Prob025_reduction/attempt_01/arch_advise.json
+A,2,Prob026_alwaysblock1,1,1,"{""query"": ""comb let module"", ""feature"": true}",3,True,False,raw/A/r2/Prob026_alwaysblock1/attempt_01/arch_advise.json
+A,2,Prob027_fadd,1,1,"{""query"": ""full adder"", ""feature"": true, ""top"": 3}",2,True,False,raw/A/r2/Prob027_fadd/attempt_01/arch_advise.json
+A,2,Prob028_m2014_q4a,1,1,"{""query"": ""latch enable Bool"", ""feature"": false}",0,False,False,raw/A/r2/Prob028_m2014_q4a/attempt_01/arch_advise.json
+A,2,Prob028_m2014_q4a,1,2,"{""query"": ""latch"", ""feature"": true}",1,True,False,raw/A/r2/Prob028_m2014_q4a/attempt_01/arch_advise.json
+A,2,Prob029_m2014_q4g,1,1,"{""query"": ""module"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r2/Prob029_m2014_q4g/attempt_01/arch_advise.json
+A,2,Prob029_m2014_q4g,1,2,"{""query"": ""parse_error"", ""feature"": false, ""top"": 5}",1,True,False,raw/A/r2/Prob029_m2014_q4g/attempt_01/arch_advise.json
+A,2,Prob030_popcount255,1,1,"{""query"": ""population count"", ""feature"": true, ""top"": 5}",1,True,False,raw/A/r2/Prob030_popcount255/attempt_01/arch_advise.json
+A,2,Prob030_popcount255,1,2,"{""query"": ""popcount"", ""feature"": true, ""top"": 5}",1,True,False,raw/A/r2/Prob030_popcount255/attempt_01/arch_advise.json
+A,2,Prob031_dff,1,1,"{""feature"": true, ""query"": ""dff""}",0,False,False,raw/A/r2/Prob031_dff/attempt_01/arch_advise.json
+A,2,Prob032_vector0,1,1,"{""query"": ""module"", ""feature"": true}",3,True,False,raw/A/r2/Prob032_vector0/attempt_01/arch_advise.json
+A,2,Prob034_dff8,1,1,"{""query"": ""module pipe_reg seq"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r2/Prob034_dff8/attempt_01/arch_advise.json
+A,2,Prob034_dff8,2,1,"{""query"": ""dff"", ""feature"": true}",3,True,False,raw/A/r2/Prob034_dff8/attempt_02/arch_advise.json
+A,2,Prob035_count1to10,1,1,"{""query"": ""synchronous reset counter"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r2/Prob035_count1to10/attempt_01/arch_advise.json
+A,2,Prob037_review2015_count1k,1,1,"{""query"": ""counter synchronous reset module seq"", ""feature"": true}",3,True,False,raw/A/r2/Prob037_review2015_count1k/attempt_01/arch_advise.json
+A,2,Prob038_count15,1,1,"{""query"": ""synchronous reset module seq reg"", ""feature"": true}",3,True,False,raw/A/r2/Prob038_count15/attempt_01/arch_advise.json
+A,2,Prob038_count15,1,2,"{""query"": ""parse_error"", ""feature"": false}",2,True,False,raw/A/r2/Prob038_count15/attempt_01/arch_advise.json
+A,2,Prob039_always_if,1,1,"{""query"": ""module comb assign procedural if"", ""feature"": true}",3,True,False,raw/A/r2/Prob039_always_if/attempt_01/arch_advise.json
+A,2,Prob039_always_if,1,2,"{""query"": ""unexpected `then` after condition"", ""feature"": false}",2,True,False,raw/A/r2/Prob039_always_if/attempt_01/arch_advise.json
+A,2,Prob040_count10,1,1,"{""feature"": true, ""query"": ""decade counter synchronous reset""}",3,True,False,raw/A/r2/Prob040_count10/attempt_01/arch_advise.json
+A,2,Prob041_dff8r,1,1,"{""query"": ""synchronous reset Reset<Sync> pipe_reg"", ""feature"": true}",3,True,False,raw/A/r2/Prob041_dff8r/attempt_01/arch_advise.json
+A,2,Prob041_dff8r,2,1,"{""query"": ""port reset name"", ""feature"": true}",3,True,False,raw/A/r2/Prob041_dff8r/attempt_02/arch_advise.json
+A,2,Prob042_vector4,1,1,"{""query"": ""replication sign extend concat 24 in[7]"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r2/Prob042_vector4/attempt_01/arch_advise.json
+A,2,Prob043_vector5,1,1,"{""feature"": true, ""query"": ""pairwise comparisons xnor""}",2,True,False,raw/A/r2/Prob043_vector5/attempt_01/arch_advise.json
+A,2,Prob044_vectorgates,1,1,"{""query"": ""bitwise OR logical OR invert concat UInt Bool"", ""feature"": true}",3,True,False,raw/A/r2/Prob044_vectorgates/attempt_01/arch_advise.json
+A,2,Prob045_edgedetect2,1,1,"{""query"": ""edge detect vector"", ""feature"": true}",3,True,False,raw/A/r2/Prob045_edgedetect2/attempt_01/arch_advise.json
+A,2,Prob045_edgedetect2,1,2,"{""query"": ""edge reserved keyword"", ""feature"": false}",0,False,False,raw/A/r2/Prob045_edgedetect2/attempt_01/arch_advise.json
+A,2,Prob045_edgedetect2,2,1,"{""feature"": true, ""query"": ""edge detect anyedge""}",3,True,False,raw/A/r2/Prob045_edgedetect2/attempt_02/arch_advise.json
+A,2,Prob046_dff8p,1,1,"{""query"": ""seq falling synchronous reset"", ""feature"": true}",3,True,False,raw/A/r2/Prob046_dff8p/attempt_01/arch_advise.json
+A,2,Prob047_dff8ar,1,1,"{""feature"": true, ""query"": ""async reset dff module seq reg Reset<Async,High> output pipe_reg""}",3,True,False,raw/A/r2/Prob047_dff8ar/attempt_01/arch_advise.json
+A,2,Prob048_m2014_q4c,1,1,"{""query"": ""d flip flop synchronous reset"", ""feature"": true}",3,True,False,raw/A/r2/Prob048_m2014_q4c/attempt_01/arch_advise.json
+A,2,Prob048_m2014_q4c,1,2,"{""query"": ""parse_error unexpected token found d""}",2,True,False,raw/A/r2/Prob048_m2014_q4c/attempt_01/arch_advise.json
+A,2,Prob049_m2014_q4b,1,1,"{""query"": ""D flip flop asynchronous reset"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r2/Prob049_m2014_q4b/attempt_01/arch_advise.json
+A,2,Prob049_m2014_q4b,2,1,"{""query"": ""dff"", ""feature"": true}",3,True,False,raw/A/r2/Prob049_m2014_q4b/attempt_02/arch_advise.json
+A,2,Prob050_kmap1,1,1,"{""feature"": true, ""query"": ""karnaugh map""}",1,True,False,raw/A/r2/Prob050_kmap1/attempt_01/arch_advise.json
+A,2,Prob051_gates4,1,1,"{""query"": ""module construct"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r2/Prob051_gates4/attempt_01/arch_advise.json
+A,2,Prob052_gates100,1,1,"{""query"": ""100-input AND OR XOR reduction"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r2/Prob052_gates100/attempt_01/arch_advise.json
+A,2,Prob053_m2014_q4d,1,1,"{""query"": ""D flip-flop pipe_reg port reg"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r2/Prob053_m2014_q4d/attempt_01/arch_advise.json
+A,2,Prob053_m2014_q4d,2,1,"{""query"": ""dff xor reg initial"", ""feature"": true}",3,True,False,raw/A/r2/Prob053_m2014_q4d/attempt_02/arch_advise.json
+A,2,Prob054_edgedetect,1,1,"{""query"": ""posedge""}",0,False,False,raw/A/r2/Prob054_edgedetect/attempt_01/arch_advise.json
+A,2,Prob054_edgedetect,2,1,"{""query"": ""edge detect rising edges"", ""feature"": true}",3,True,False,raw/A/r2/Prob054_edgedetect/attempt_02/arch_advise.json
+A,2,Prob055_conditional,1,1,"{""query"": ""min unsigned compare"", ""feature"": true}",1,True,False,raw/A/r2/Prob055_conditional/attempt_01/arch_advise.json
+A,2,Prob056_ece241_2013_q7,1,1,"{""query"": ""JK flip-flop"", ""feature"": true}",3,True,False,raw/A/r2/Prob056_ece241_2013_q7/attempt_01/arch_advise.json
+A,2,Prob057_kmap2,1,1,"{""query"": ""combinational module"", ""feature"": true}",3,True,False,raw/A/r2/Prob057_kmap2/attempt_01/arch_advise.json
+A,2,Prob058_alwaysblock2,1,1,"{""feature"": true, ""query"": ""module comb seq xor assign""}",3,True,False,raw/A/r2/Prob058_alwaysblock2/attempt_01/arch_advise.json
+A,2,Prob059_wire4,1,1,"{""feature"": true, ""query"": ""module port connections""}",3,True,False,raw/A/r2/Prob059_wire4/attempt_01/arch_advise.json
+A,2,Prob060_m2014_q4k,1,1,"{""feature"": true, ""query"": ""synchronous reset Reset<Sync, Low> reg resetn""}",3,True,False,raw/A/r2/Prob060_m2014_q4k/attempt_01/arch_advise.json
+A,2,Prob061_2014_q4a,1,1,"{""query"": ""pipe_reg"", ""feature"": true, ""top"": 3}",2,True,False,raw/A/r2/Prob061_2014_q4a/attempt_01/arch_advise.json
+A,2,Prob062_bugs_mux2,1,1,"{""feature"": true, ""query"": ""2-to-1 mux""}",3,True,False,raw/A/r2/Prob062_bugs_mux2/attempt_01/arch_advise.json
+A,2,Prob062_bugs_mux2,2,1,"{""query"": ""mux"", ""feature"": true}",3,True,False,raw/A/r2/Prob062_bugs_mux2/attempt_02/arch_advise.json
+A,2,Prob062_bugs_mux2,3,1,"{""query"": ""mux"", ""feature"": true}",3,True,False,raw/A/r2/Prob062_bugs_mux2/attempt_03/arch_advise.json
+A,2,Prob062_bugs_mux2,4,1,"{""query"": ""mux sel width 8-bit"", ""feature"": true}",3,True,False,raw/A/r2/Prob062_bugs_mux2/attempt_04/arch_advise.json
+A,2,Prob062_bugs_mux2,5,1,"{""query"": ""mux sel width"", ""feature"": true}",3,True,False,raw/A/r2/Prob062_bugs_mux2/attempt_05/arch_advise.json
+A,2,Prob063_review2015_shiftcount,1,1,"{""query"": ""shift register decrement"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r2/Prob063_review2015_shiftcount/attempt_01/arch_advise.json
+A,2,Prob063_review2015_shiftcount,2,1,"{""query"": ""reg init reset none"", ""feature"": true}",3,True,False,raw/A/r2/Prob063_review2015_shiftcount/attempt_02/arch_advise.json
+A,2,Prob063_review2015_shiftcount,3,1,"{""query"": ""shift register MSB-first decrement"", ""feature"": true}",3,True,False,raw/A/r2/Prob063_review2015_shiftcount/attempt_03/arch_advise.json
+A,2,Prob064_vector3,1,1,"{""query"": ""concatenate inputs 5-bit outputs 8-bit"", ""feature"": true}",3,True,False,raw/A/r2/Prob064_vector3/attempt_01/arch_advise.json
+A,2,Prob064_vector3,1,2,"{""query"": ""'packed' reserved SystemVerilog keyword""}",0,False,False,raw/A/r2/Prob064_vector3/attempt_01/arch_advise.json
+A,2,Prob065_7420,1,1,"{""feature"": true, ""query"": ""7420 4-input NAND""}",3,True,False,raw/A/r2/Prob065_7420/attempt_01/arch_advise.json
+A,2,Prob066_edgecapture,1,1,"{""feature"": true, ""query"": ""capture falling edge latch reset synchronous input 1->0 per-bit""}",3,True,False,raw/A/r2/Prob066_edgecapture/attempt_01/arch_advise.json
+A,2,Prob066_edgecapture,2,1,"{""query"": ""pipe_reg reset"", ""feature"": true}",3,True,False,raw/A/r2/Prob066_edgecapture/attempt_02/arch_advise.json
+A,2,Prob066_edgecapture,3,1,"{""query"": ""falling edge capture"", ""feature"": true}",3,True,False,raw/A/r2/Prob066_edgecapture/attempt_03/arch_advise.json
+A,2,Prob066_edgecapture,4,1,"{""query"": ""falling edge capture"", ""feature"": true}",3,True,False,raw/A/r2/Prob066_edgecapture/attempt_04/arch_advise.json
+A,2,Prob066_edgecapture,5,1,"{""query"": ""falling-edge capture per-bit detect 1->0 latch until reset"", ""feature"": true}",3,True,False,raw/A/r2/Prob066_edgecapture/attempt_05/arch_advise.json
+A,2,Prob067_countslow,1,1,"{""feature"": true, ""query"": ""synchronous reset module""}",3,True,False,raw/A/r2/Prob067_countslow/attempt_01/arch_advise.json
+A,2,Prob068_countbcd,1,1,"{""feature"": true, ""query"": ""bcd counter""}",3,True,False,raw/A/r2/Prob068_countbcd/attempt_01/arch_advise.json
+A,2,Prob068_countbcd,2,1,"{""query"": ""concatenation indefinite width"", ""top"": 5}",0,False,False,raw/A/r2/Prob068_countbcd/attempt_02/arch_advise.json
+A,2,Prob068_countbcd,2,2,"{""feature"": true, ""query"": ""concatenation width literal UInt cast"", ""top"": 5}",2,True,False,raw/A/r2/Prob068_countbcd/attempt_02/arch_advise.json
+A,2,Prob069_truthtable1,1,1,"{""query"": ""module construct"", ""feature"": true}",3,True,False,raw/A/r2/Prob069_truthtable1/attempt_01/arch_advise.json
+A,2,Prob070_ece241_2013_q2,1,1,"{""query"": ""sum of products product of sums minimization"", ""feature"": true}",3,True,False,raw/A/r2/Prob070_ece241_2013_q2/attempt_01/arch_advise.json
+A,2,Prob070_ece241_2013_q2,3,1,"{""query"": ""sop pos kmap"", ""feature"": true}",3,True,False,raw/A/r2/Prob070_ece241_2013_q2/attempt_03/arch_advise.json
+A,2,Prob072_thermostat,1,1,"{""query"": ""thermostat module comb port Bool heater aircon fan mode too_cold too_hot fan_on"", ""feature"": true}",3,True,False,raw/A/r2/Prob072_thermostat/attempt_01/arch_advise.json
+A,2,Prob073_dff16e,1,1,"{""feature"": true, ""query"": ""byte enable synchronous reset""}",3,True,False,raw/A/r2/Prob073_dff16e/attempt_01/arch_advise.json
+A,2,Prob074_ece241_2014_q4,1,1,"{""query"": ""parse_error"", ""feature"": false}",3,True,False,raw/A/r2/Prob074_ece241_2014_q4/attempt_01/arch_advise.json
+A,2,Prob074_ece241_2014_q4,1,2,"{""query"": ""reg initial value syntax"", ""feature"": false}",3,True,False,raw/A/r2/Prob074_ece241_2014_q4/attempt_01/arch_advise.json
+A,2,Prob075_counter_2bc,1,1,"{""feature"": true, ""query"": ""saturating counter""}",3,True,False,raw/A/r2/Prob075_counter_2bc/attempt_01/arch_advise.json
+A,2,Prob076_always_case,1,1,"{""query"": ""multiplexer mux sel match unique match"", ""feature"": true}",3,True,False,raw/A/r2/Prob076_always_case/attempt_01/arch_advise.json
+A,2,Prob077_wire_decl,1,1,"{""feature"": true, ""query"": ""wire declaration""}",3,True,False,raw/A/r2/Prob077_wire_decl/attempt_01/arch_advise.json
+A,2,Prob079_fsm3onehot,1,1,"{""feature"": true, ""query"": ""one-hot state machine Moore next-state logic""}",3,True,False,raw/A/r2/Prob079_fsm3onehot/attempt_01/arch_advise.json
+A,2,Prob080_timer,1,1,"{""query"": ""down counter"", ""feature"": true}",3,True,False,raw/A/r2/Prob080_timer/attempt_01/arch_advise.json
+A,2,Prob081_7458,1,1,"{""feature"": true, ""query"": ""7458 AND OR gates""}",3,True,False,raw/A/r2/Prob081_7458/attempt_01/arch_advise.json
+A,2,Prob082_lfsr32,1,1,"{""query"": ""galois lfsr taps mask right shift"", ""feature"": true}",3,True,False,raw/A/r2/Prob082_lfsr32/attempt_01/arch_advise.json
+A,2,Prob083_mt2015_q4b,1,1,"{""query"": ""xnor equivalence"", ""feature"": true}",3,True,False,raw/A/r2/Prob083_mt2015_q4b/attempt_01/arch_advise.json
+A,2,Prob085_shift4,1,1,"{""query"": ""module seq async reset pipe_reg Reset<Async, High>"", ""feature"": true}",3,True,False,raw/A/r2/Prob085_shift4/attempt_01/arch_advise.json
+A,2,Prob085_shift4,1,2,"{""query"": ""parse_error"", ""feature"": false}",3,True,False,raw/A/r2/Prob085_shift4/attempt_01/arch_advise.json
+A,2,Prob086_lfsr5,1,1,"{""feature"": true, ""query"": ""galois lfsr taps 5 3""}",1,True,False,raw/A/r2/Prob086_lfsr5/attempt_01/arch_advise.json
+A,2,Prob087_gates,1,1,"{""query"": ""and or xor nand nor xnor and-not"", ""feature"": true}",3,True,False,raw/A/r2/Prob087_gates/attempt_01/arch_advise.json
+A,2,Prob089_ece241_2014_q5a,1,1,"{""feature"": true, ""query"": ""serial two's complement Moore machine""}",3,True,False,raw/A/r2/Prob089_ece241_2014_q5a/attempt_01/arch_advise.json
+A,2,Prob090_circuit1,1,1,"{""feature"": true, ""query"": ""combinational AND gate""}",3,True,False,raw/A/r2/Prob090_circuit1/attempt_01/arch_advise.json
+A,2,Prob091_2012_q2b,1,1,"{""feature"": true, ""query"": ""one-hot fsm next-state logic""}",3,True,False,raw/A/r2/Prob091_2012_q2b/attempt_01/arch_advise.json
+A,2,Prob092_gatesv100,1,1,"{""feature"": true, ""query"": ""shift concat rotate bits wrap around neighbour left right 100-bit""}",3,True,False,raw/A/r2/Prob092_gatesv100/attempt_01/arch_advise.json
+A,2,Prob093_ece241_2014_q3,1,1,"{""query"": ""multiplexer 2-to-1 4-to-1 implementation using muxes feature"", ""feature"": true}",3,True,False,raw/A/r2/Prob093_ece241_2014_q3/attempt_01/arch_advise.json
+A,2,Prob093_ece241_2014_q3,2,1,"{""feature"": true, ""query"": ""4-to-1 multiplexer ordering mux_in bit order""}",3,True,False,raw/A/r2/Prob093_ece241_2014_q3/attempt_02/arch_advise.json
+A,2,Prob093_ece241_2014_q3,4,1,"{""query"": ""multiplexer"", ""feature"": true}",3,True,False,raw/A/r2/Prob093_ece241_2014_q3/attempt_04/arch_advise.json
+A,2,Prob093_ece241_2014_q3,5,1,"{""feature"": true, ""query"": ""multiplexer""}",3,True,False,raw/A/r2/Prob093_ece241_2014_q3/attempt_05/arch_advise.json
+A,2,Prob094_gatesv,1,1,"{""query"": ""module"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r2/Prob094_gatesv/attempt_01/arch_advise.json
+A,2,Prob095_review2015_fsmshift,2,1,"{""query"": ""synchronous reset"", ""feature"": true}",3,True,False,raw/A/r2/Prob095_review2015_fsmshift/attempt_02/arch_advise.json
+A,2,Prob095_review2015_fsmshift,3,1,"{""query"": ""synchronous reset edge detect"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r2/Prob095_review2015_fsmshift/attempt_03/arch_advise.json
+A,2,Prob095_review2015_fsmshift,4,1,"{""query"": ""synchronous reset edge detect"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r2/Prob095_review2015_fsmshift/attempt_04/arch_advise.json
+A,2,Prob095_review2015_fsmshift,5,1,"{""query"": ""synchronous reset"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r2/Prob095_review2015_fsmshift/attempt_05/arch_advise.json
+A,2,Prob096_review2015_fsmseq,1,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r2/Prob096_review2015_fsmseq/attempt_01/arch_advise.json
+A,2,Prob097_mux9to1v,1,1,"{""feature"": true, ""query"": ""multiplexer mux 9-to-1 16-bit sel 4-bit""}",3,True,False,raw/A/r2/Prob097_mux9to1v/attempt_01/arch_advise.json
+A,2,Prob097_mux9to1v,1,2,"{""query"": ""default reserved""}",3,True,False,raw/A/r2/Prob097_mux9to1v/attempt_01/arch_advise.json
+A,2,Prob098_circuit7,2,1,"{""query"": ""two consecutive samples equal"", ""feature"": true}",3,True,False,raw/A/r2/Prob098_circuit7/attempt_02/arch_advise.json
+A,2,Prob098_circuit7,3,1,"{""query"": ""seq reg pipe_reg output"", ""feature"": true}",3,True,False,raw/A/r2/Prob098_circuit7/attempt_03/arch_advise.json
+A,2,Prob098_circuit7,4,1,"{""feature"": false, ""query"": ""register init X initial value uninitialized behavior""}",0,False,False,raw/A/r2/Prob098_circuit7/attempt_04/arch_advise.json
+A,2,Prob098_circuit7,5,1,"{""query"": ""sequential samples previous input"", ""feature"": true}",3,True,False,raw/A/r2/Prob098_circuit7/attempt_05/arch_advise.json
+A,2,Prob099_m2014_q6c,1,1,"{""query"": ""one-hot state machine"", ""feature"": true}",3,True,False,raw/A/r2/Prob099_m2014_q6c/attempt_01/arch_advise.json
+A,2,Prob099_m2014_q6c,4,1,"{""feature"": true, ""query"": ""one-hot next-state""}",3,True,False,raw/A/r2/Prob099_m2014_q6c/attempt_04/arch_advise.json
+A,2,Prob099_m2014_q6c,5,1,"{""query"": ""one-hot fsm y[1] y[3"", ""feature"": true}",3,True,False,raw/A/r2/Prob099_m2014_q6c/attempt_05/arch_advise.json
+A,2,Prob100_fsm3comb,1,1,"{""feature"": true, ""query"": ""moore fsm combinational""}",3,True,False,raw/A/r2/Prob100_fsm3comb/attempt_01/arch_advise.json
+A,2,Prob101_circuit4,1,1,"{""feature"": true, ""query"": ""combinational OR logic b c""}",3,True,False,raw/A/r2/Prob101_circuit4/attempt_01/arch_advise.json
+A,2,Prob102_circuit3,1,1,"{""feature"": true, ""query"": ""module combinational""}",3,True,False,raw/A/r2/Prob102_circuit3/attempt_01/arch_advise.json
+A,2,Prob103_circuit2,1,1,"{""query"": ""xnor parity"", ""feature"": true}",3,True,False,raw/A/r2/Prob103_circuit2/attempt_01/arch_advise.json
+A,2,Prob104_mt2015_muxdff,3,1,"{""query"": ""port reg pipe_reg output latency"", ""feature"": true}",3,True,False,raw/A/r2/Prob104_mt2015_muxdff/attempt_03/arch_advise.json
+A,2,Prob104_mt2015_muxdff,4,1,"{""query"": ""pipe_reg module"", ""feature"": true}",3,True,False,raw/A/r2/Prob104_mt2015_muxdff/attempt_04/arch_advise.json
+A,2,Prob105_rotate100,1,1,"{""feature"": true, ""query"": ""rotator rotate left right""}",3,True,False,raw/A/r2/Prob105_rotate100/attempt_01/arch_advise.json
+A,2,Prob106_always_nolatches,1,1,"{""query"": ""ps/2 scancode arrow"", ""feature"": true}",0,False,False,raw/A/r2/Prob106_always_nolatches/attempt_01/arch_advise.json
+A,2,Prob107_fsm1s,1,1,"{""query"": ""fsm synchronous reset"", ""feature"": true}",3,True,False,raw/A/r2/Prob107_fsm1s/attempt_01/arch_advise.json
+A,2,Prob108_rule90,1,1,"{""query"": ""rule 90 cellular automaton"", ""feature"": true}",0,False,False,raw/A/r2/Prob108_rule90/attempt_01/arch_advise.json
+A,2,Prob109_fsm1,1,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r2/Prob109_fsm1/attempt_01/arch_advise.json
+A,2,Prob111_fsm2s,1,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r2/Prob111_fsm2s/attempt_01/arch_advise.json
+A,2,Prob112_always_case2,1,1,"{""query"": ""priority encoder"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r2/Prob112_always_case2/attempt_01/arch_advise.json
+A,2,Prob113_2012_q1g,1,1,"{""feature"": true, ""query"": ""module Bool port""}",3,True,False,raw/A/r2/Prob113_2012_q1g/attempt_01/arch_advise.json
+A,2,Prob114_bugs_case,1,1,"{""query"": ""parse_error"", ""top"": 5}",5,True,False,raw/A/r2/Prob114_bugs_case/attempt_01/arch_advise.json
+A,2,Prob115_shift18,1,1,"{""feature"": true, ""query"": ""arithmetic shift""}",3,True,False,raw/A/r2/Prob115_shift18/attempt_01/arch_advise.json
+A,2,Prob116_m2014_q3,1,1,"{""query"": ""module construct"", ""feature"": true}",3,True,False,raw/A/r2/Prob116_m2014_q3/attempt_01/arch_advise.json
+A,2,Prob116_m2014_q3,2,1,"{""query"": ""karnaugh"", ""feature"": true}",3,True,False,raw/A/r2/Prob116_m2014_q3/attempt_02/arch_advise.json
+A,2,Prob116_m2014_q3,2,2,"{""query"": ""unexpected token: expected ;, found u"", ""feature"": false}",3,True,False,raw/A/r2/Prob116_m2014_q3/attempt_02/arch_advise.json
+A,2,Prob117_circuit9,1,1,"{""feature"": true, ""query"": ""modulo 7 counter""}",3,True,False,raw/A/r2/Prob117_circuit9/attempt_01/arch_advise.json
+A,2,Prob118_history_shift,1,1,"{""feature"": true, ""query"": ""branch history misprediction 32-bit predict_valid predict_taken train_mispredicted train_history train_taken""}",3,True,False,raw/A/r2/Prob118_history_shift/attempt_01/arch_advise.json
+A,2,Prob119_fsm3,1,1,"{""query"": ""fsm"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r2/Prob119_fsm3/attempt_01/arch_advise.json
+A,2,Prob120_fsm3s,1,1,"{""feature"": true, ""query"": ""fsm construct""}",3,True,False,raw/A/r2/Prob120_fsm3s/attempt_01/arch_advise.json
+A,2,Prob121_2014_q3bfsm,1,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r2/Prob121_2014_q3bfsm/attempt_01/arch_advise.json
+A,2,Prob122_kmap4,1,1,"{""query"": ""xor parity four inputs"", ""feature"": true}",3,True,False,raw/A/r2/Prob122_kmap4/attempt_01/arch_advise.json
+A,2,Prob123_bugs_addsubz,1,1,"{""query"": ""adder subtract zero flag"", ""feature"": true}",3,True,False,raw/A/r2/Prob123_bugs_addsubz/attempt_01/arch_advise.json
+A,2,Prob124_rule110,1,1,"{""feature"": true, ""query"": ""Rule 110 cellular automaton, bitwise neighbor shifts, 512-bit vector""}",3,True,False,raw/A/r2/Prob124_rule110/attempt_01/arch_advise.json
+A,2,Prob125_kmap3,1,1,"{""query"": ""module"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r2/Prob125_kmap3/attempt_01/arch_advise.json
+A,2,Prob126_circuit6,1,1,"{""query"": ""combinational lookup table mapping"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r2/Prob126_circuit6/attempt_01/arch_advise.json
+A,2,Prob127_lemmings1,1,1,"{""query"": ""fsm Reset<Async>"", ""feature"": true}",3,True,False,raw/A/r2/Prob127_lemmings1/attempt_01/arch_advise.json
+A,2,Prob127_lemmings1,2,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r2/Prob127_lemmings1/attempt_02/arch_advise.json
+A,2,Prob128_fsm_ps2,1,1,"{""feature"": true, ""query"": ""fsm module seq synchronous reset PS/2 message boundary in[3] start bit search""}",3,True,False,raw/A/r2/Prob128_fsm_ps2/attempt_01/arch_advise.json
+A,2,Prob129_ece241_2013_q8,1,1,"{""feature"": true, ""query"": ""Mealy FSM sequence 101 overlapping 3 states negative-edge asynchronous reset""}",3,True,False,raw/A/r2/Prob129_ece241_2013_q8/attempt_01/arch_advise.json
+A,2,Prob130_circuit5,1,1,"{""query"": ""match statement c select case multiplexer"", ""feature"": true}",3,True,False,raw/A/r2/Prob130_circuit5/attempt_01/arch_advise.json
+A,2,Prob130_circuit5,1,2,"{""query"": ""unexpected token expected identifier found ; match 0 =>""}",3,True,False,raw/A/r2/Prob130_circuit5/attempt_01/arch_advise.json
+A,2,Prob131_mt2015_q4,1,1,"{""query"": ""inst connections"", ""feature"": true, ""top"": 3}",0,False,False,raw/A/r2/Prob131_mt2015_q4/attempt_01/arch_advise.json
+A,2,Prob132_always_if2,1,1,"{""feature"": true, ""query"": ""always @(*) latch inferred combinational always missing else""}",3,True,False,raw/A/r2/Prob132_always_if2/attempt_01/arch_advise.json
+A,2,Prob133_2014_q3fsm,1,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r2/Prob133_2014_q3fsm/attempt_01/arch_advise.json
+A,2,Prob133_2014_q3fsm,2,1,"{""query"": ""fsm three cycle window count z next cycle"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r2/Prob133_2014_q3fsm/attempt_02/arch_advise.json
+A,2,Prob133_2014_q3fsm,3,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r2/Prob133_2014_q3fsm/attempt_03/arch_advise.json
+A,2,Prob133_2014_q3fsm,4,1,"{""feature"": true, ""query"": ""fsm""}",3,True,False,raw/A/r2/Prob133_2014_q3fsm/attempt_04/arch_advise.json
+A,2,Prob134_2014_q3c,1,1,"{""query"": ""fsm next state Y0 output mapping"", ""feature"": true}",3,True,False,raw/A/r2/Prob134_2014_q3c/attempt_01/arch_advise.json
+A,2,Prob135_m2014_q6b,2,1,"{""feature"": true, ""query"": ""next-state y1 fsm""}",3,True,False,raw/A/r2/Prob135_m2014_q6b/attempt_02/arch_advise.json
+A,2,Prob136_m2014_q6,1,1,"{""feature"": true, ""query"": ""fsm""}",3,True,False,raw/A/r2/Prob136_m2014_q6/attempt_01/arch_advise.json
+A,2,Prob136_m2014_q6,2,1,"{""feature"": true, ""query"": ""fsm""}",3,True,False,raw/A/r2/Prob136_m2014_q6/attempt_02/arch_advise.json
+A,2,Prob137_fsm_serial,1,1,"{""feature"": true, ""query"": ""fsm serial start stop bit""}",3,True,False,raw/A/r2/Prob137_fsm_serial/attempt_01/arch_advise.json
+A,2,Prob138_2012_q2fsm,1,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r2/Prob138_2012_q2fsm/attempt_01/arch_advise.json
+A,2,Prob139_2013_q2bfsm,1,1,"{""query"": ""fsm synchronous reset"", ""feature"": true}",3,True,False,raw/A/r2/Prob139_2013_q2bfsm/attempt_01/arch_advise.json
+A,2,Prob139_2013_q2bfsm,1,2,"{""query"": ""parse_error"", ""feature"": false}",3,True,False,raw/A/r2/Prob139_2013_q2bfsm/attempt_01/arch_advise.json
+A,2,Prob139_2013_q2bfsm,2,1,"{""query"": ""unique case Icarus unique ignored"", ""feature"": false}",0,False,False,raw/A/r2/Prob139_2013_q2bfsm/attempt_02/arch_advise.json
+A,2,Prob139_2013_q2bfsm,2,2,"{""query"": ""fsm outputs combinational vs registered"", ""feature"": true}",3,True,False,raw/A/r2/Prob139_2013_q2bfsm/attempt_02/arch_advise.json
+A,2,Prob139_2013_q2bfsm,4,1,"{""query"": ""synchronous reset deassertion edge detect"", ""feature"": true}",3,True,False,raw/A/r2/Prob139_2013_q2bfsm/attempt_04/arch_advise.json
+A,2,Prob139_2013_q2bfsm,5,1,"{""feature"": true, ""query"": ""fsm synchronous reset deassertion""}",3,True,False,raw/A/r2/Prob139_2013_q2bfsm/attempt_05/arch_advise.json
+A,2,Prob140_fsm_hdlc,2,1,"{""feature"": true, ""query"": ""hdlc bit stuffing fsm flag discard error 01111110 0111110 01111111""}",3,True,False,raw/A/r2/Prob140_fsm_hdlc/attempt_02/arch_advise.json
+A,2,Prob140_fsm_hdlc,3,1,"{""feature"": true, ""query"": ""hdlc flag discard err fsm""}",3,True,False,raw/A/r2/Prob140_fsm_hdlc/attempt_03/arch_advise.json
+A,2,Prob140_fsm_hdlc,4,1,"{""feature"": true, ""query"": ""fsm moore pipe_reg outputs one-cycle delay""}",3,True,False,raw/A/r2/Prob140_fsm_hdlc/attempt_04/arch_advise.json
+A,2,Prob141_count_clock,1,1,"{""feature"": true, ""query"": ""12-hour clock BCD hours minutes seconds pm indicator""}",3,True,False,raw/A/r2/Prob141_count_clock/attempt_01/arch_advise.json
+A,2,Prob142_lemmings2,1,1,"{""query"": ""fsm moore"", ""feature"": true}",3,True,False,raw/A/r2/Prob142_lemmings2/attempt_01/arch_advise.json
+A,2,Prob143_fsm_onehot,1,1,"{""feature"": true, ""query"": ""one-hot next_state outputs fsm""}",3,True,False,raw/A/r2/Prob143_fsm_onehot/attempt_01/arch_advise.json
+A,2,Prob144_conwaylife,1,1,"{""query"": ""game of life torus 16x16"", ""feature"": true}",3,True,False,raw/A/r2/Prob144_conwaylife/attempt_01/arch_advise.json
+A,2,Prob146_fsm_serialdata,1,1,"{""query"": ""fsm serial start stop bit"", ""feature"": true}",3,True,False,raw/A/r2/Prob146_fsm_serialdata/attempt_01/arch_advise.json
+A,2,Prob146_fsm_serialdata,1,2,"{""query"": ""parse_error"", ""feature"": false}",3,True,False,raw/A/r2/Prob146_fsm_serialdata/attempt_01/arch_advise.json
+A,2,Prob146_fsm_serialdata,1,3,"{""query"": ""SHIFTL expects 8 bits"", ""feature"": false}",0,False,False,raw/A/r2/Prob146_fsm_serialdata/attempt_01/arch_advise.json
+A,2,Prob146_fsm_serialdata,2,1,"{""feature"": true, ""query"": ""fsm serial start stop"", ""top"": 5}",5,True,False,raw/A/r2/Prob146_fsm_serialdata/attempt_02/arch_advise.json
+A,2,Prob146_fsm_serialdata,3,1,"{""query"": ""serial"", ""feature"": true}",3,True,False,raw/A/r2/Prob146_fsm_serialdata/attempt_03/arch_advise.json
+A,2,Prob146_fsm_serialdata,4,1,"{""query"": ""serial start stop fsm"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r2/Prob146_fsm_serialdata/attempt_04/arch_advise.json
+A,2,Prob147_circuit10,1,1,"{""query"": ""serial full adder carry sum q = a ^ b ^ carry carry_out majority"", ""feature"": true}",3,True,False,raw/A/r2/Prob147_circuit10/attempt_01/arch_advise.json
+A,2,Prob148_2013_q2afsm,1,1,"{""query"": ""parse_error"", ""feature"": false}",3,True,False,raw/A/r2/Prob148_2013_q2afsm/attempt_01/arch_advise.json
+A,2,Prob149_ece241_2013_q4,1,1,"{""feature"": true, ""query"": ""fsm sensors supplemental flow dfr water level mapping""}",3,True,False,raw/A/r2/Prob149_ece241_2013_q4/attempt_01/arch_advise.json
+A,2,Prob149_ece241_2013_q4,2,1,"{""query"": ""previous sensor change level"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r2/Prob149_ece241_2013_q4/attempt_02/arch_advise.json
+A,2,Prob149_ece241_2013_q4,3,1,"{""query"": ""synchronous outputs pipe_reg"", ""feature"": true}",3,True,False,raw/A/r2/Prob149_ece241_2013_q4/attempt_03/arch_advise.json
+A,2,Prob149_ece241_2013_q4,4,1,"{""query"": ""previous sensor change level"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r2/Prob149_ece241_2013_q4/attempt_04/arch_advise.json
+A,2,Prob149_ece241_2013_q4,5,1,"{""query"": ""sensor change previous level upward one-cycle supplemental"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r2/Prob149_ece241_2013_q4/attempt_05/arch_advise.json
+A,2,Prob150_review2015_fsmonehot,1,1,"{""query"": ""one-hot fsm"", ""feature"": true}",3,True,False,raw/A/r2/Prob150_review2015_fsmonehot/attempt_01/arch_advise.json
+A,2,Prob150_review2015_fsmonehot,2,1,"{""query"": ""one-hot fsm next state Moore"", ""feature"": true}",3,True,False,raw/A/r2/Prob150_review2015_fsmonehot/attempt_02/arch_advise.json
+A,2,Prob151_review2015_fsm,1,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r2/Prob151_review2015_fsm/attempt_01/arch_advise.json
+A,2,Prob151_review2015_fsm,2,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r2/Prob151_review2015_fsm/attempt_02/arch_advise.json
+A,2,Prob151_review2015_fsm,4,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r2/Prob151_review2015_fsm/attempt_04/arch_advise.json
+A,2,Prob151_review2015_fsm,5,1,"{""feature"": true, ""query"": ""fsm""}",3,True,False,raw/A/r2/Prob151_review2015_fsm/attempt_05/arch_advise.json
+A,2,Prob152_lemmings3,1,1,"{""query"": ""fsm moore"", ""feature"": true}",3,True,False,raw/A/r2/Prob152_lemmings3/attempt_01/arch_advise.json
+A,2,Prob153_gshare,2,1,"{""query"": ""gshare pht"", ""feature"": true}",2,True,False,raw/A/r2/Prob153_gshare/attempt_02/arch_advise.json
+A,2,Prob153_gshare,3,1,"{""query"": ""Icarus segmentation fault"", ""feature"": false}",0,False,False,raw/A/r2/Prob153_gshare/attempt_03/arch_advise.json
+A,2,Prob153_gshare,3,2,"{""query"": ""multi-dim array"", ""feature"": true}",1,True,False,raw/A/r2/Prob153_gshare/attempt_03/arch_advise.json
+A,2,Prob153_gshare,4,1,"{""query"": ""regfile array 2-bit counters pht gshare"", ""feature"": true}",3,True,False,raw/A/r2/Prob153_gshare/attempt_04/arch_advise.json
+A,2,Prob154_fsm_ps2data,1,1,"{""feature"": true, ""query"": ""fsm message boundary byte in[3]""}",3,True,False,raw/A/r2/Prob154_fsm_ps2data/attempt_01/arch_advise.json
+A,2,Prob154_fsm_ps2data,2,1,"{""feature"": true, ""query"": ""fsm""}",3,True,False,raw/A/r2/Prob154_fsm_ps2data/attempt_02/arch_advise.json
+A,2,Prob154_fsm_ps2data,3,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r2/Prob154_fsm_ps2data/attempt_03/arch_advise.json
+A,2,Prob154_fsm_ps2data,4,1,"{""feature"": true, ""query"": ""fsm""}",3,True,False,raw/A/r2/Prob154_fsm_ps2data/attempt_04/arch_advise.json
+A,2,Prob154_fsm_ps2data,5,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r2/Prob154_fsm_ps2data/attempt_05/arch_advise.json
+A,2,Prob155_lemmings4,1,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r2/Prob155_lemmings4/attempt_01/arch_advise.json
+A,2,Prob155_lemmings4,2,1,"{""query"": ""lemmings dig fall bump state machine"", ""feature"": true}",3,True,False,raw/A/r2/Prob155_lemmings4/attempt_02/arch_advise.json
+A,2,Prob155_lemmings4,4,1,"{""query"": ""lemmings dig fall bump precedence"", ""feature"": true}",3,True,False,raw/A/r2/Prob155_lemmings4/attempt_04/arch_advise.json
+A,2,Prob155_lemmings4,5,1,"{""query"": ""lemmings"", ""feature"": true}",3,True,False,raw/A/r2/Prob155_lemmings4/attempt_05/arch_advise.json
+A,3,Prob001_zero,1,1,"{""query"": ""module"", ""feature"": true, ""top"": 5}",0,False,False,raw/A/r3/Prob001_zero/attempt_01/arch_advise.json
+A,3,Prob002_m2014_q4i,1,1,"{""query"": ""module"", ""feature"": true}",1,True,False,raw/A/r3/Prob002_m2014_q4i/attempt_01/arch_advise.json
+A,3,Prob003_step_one,1,1,"{""query"": ""module"", ""feature"": true, ""top"": 3}",2,True,False,raw/A/r3/Prob003_step_one/attempt_01/arch_advise.json
+A,3,Prob004_vector2,1,1,"{""query"": ""byte reverse vector"", ""feature"": true, ""top"": 3}",0,False,False,raw/A/r3/Prob004_vector2/attempt_01/arch_advise.json
+A,3,Prob005_notgate,1,1,"{""query"": ""not gate module"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob005_notgate/attempt_01/arch_advise.json
+A,3,Prob006_vectorr,1,1,"{""query"": ""bit reverse"", ""feature"": true}",3,True,False,raw/A/r3/Prob006_vectorr/attempt_01/arch_advise.json
+A,3,Prob007_wire,1,1,"{""query"": ""module wire combinational"", ""feature"": true}",3,True,False,raw/A/r3/Prob007_wire/attempt_01/arch_advise.json
+A,3,Prob008_m2014_q4h,1,1,"{""query"": ""module combinational assign out = in"", ""feature"": true}",3,True,False,raw/A/r3/Prob008_m2014_q4h/attempt_01/arch_advise.json
+A,3,Prob009_popcount3,1,1,"{""query"": ""population count"", ""feature"": true, ""top"": 3}",0,False,False,raw/A/r3/Prob009_popcount3/attempt_01/arch_advise.json
+A,3,Prob009_popcount3,1,2,"{""query"": ""module"", ""feature"": false, ""top"": 3}",0,False,False,raw/A/r3/Prob009_popcount3/attempt_01/arch_advise.json
+A,3,Prob010_mt2015_q4a,1,1,"{""query"": ""module construct"", ""feature"": true}",3,True,False,raw/A/r3/Prob010_mt2015_q4a/attempt_01/arch_advise.json
+A,3,Prob011_norgate,1,1,"{""query"": ""module"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob011_norgate/attempt_01/arch_advise.json
+A,3,Prob012_xnorgate,1,1,"{""feature"": true, ""query"": ""xnor""}",0,False,False,raw/A/r3/Prob012_xnorgate/attempt_01/arch_advise.json
+A,3,Prob013_m2014_q4e,1,1,"{""query"": ""module construct"", ""feature"": true}",3,True,False,raw/A/r3/Prob013_m2014_q4e/attempt_01/arch_advise.json
+A,3,Prob014_andgate,1,1,"{""query"": ""and gate module"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob014_andgate/attempt_01/arch_advise.json
+A,3,Prob015_vector1,1,1,"{""query"": ""bit-slice"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob015_vector1/attempt_01/arch_advise.json
+A,3,Prob016_m2014_q4j,1,1,"{""query"": ""module"", ""feature"": true}",3,True,False,raw/A/r3/Prob016_m2014_q4j/attempt_01/arch_advise.json
+A,3,Prob017_mux2to1v,1,1,"{""feature"": true, ""query"": ""module mux 2-1 100 bits""}",3,True,False,raw/A/r3/Prob017_mux2to1v/attempt_01/arch_advise.json
+A,3,Prob018_mux256to1,1,1,"{""feature"": true, ""query"": ""variable bit-select in vector""}",3,True,False,raw/A/r3/Prob018_mux256to1/attempt_01/arch_advise.json
+A,3,Prob019_m2014_q4f,1,1,"{""feature"": true, ""query"": ""module construct""}",3,True,False,raw/A/r3/Prob019_m2014_q4f/attempt_01/arch_advise.json
+A,3,Prob020_mt2015_eq2,1,1,"{""query"": ""equality comparator 2-bit"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob020_mt2015_eq2/attempt_01/arch_advise.json
+A,3,Prob021_mux256to1v,1,1,"{""query"": ""variable part-select"", ""feature"": true}",0,False,False,raw/A/r3/Prob021_mux256to1v/attempt_01/arch_advise.json
+A,3,Prob021_mux256to1v,2,1,"{""query"": ""let wire multiple drivers"", ""feature"": true}",2,True,False,raw/A/r3/Prob021_mux256to1v/attempt_02/arch_advise.json
+A,3,Prob022_mux2to1,1,1,"{""query"": ""module mux"", ""feature"": true}",3,True,False,raw/A/r3/Prob022_mux2to1/attempt_01/arch_advise.json
+A,3,Prob023_vector100r,1,1,"{""query"": ""bit reverse"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r3/Prob023_vector100r/attempt_01/arch_advise.json
+A,3,Prob024_hadd,1,1,"{""feature"": true, ""query"": ""half adder""}",2,True,False,raw/A/r3/Prob024_hadd/attempt_01/arch_advise.json
+A,3,Prob025_reduction,1,1,"{""query"": ""parity xor even parity"", ""feature"": true}",2,True,False,raw/A/r3/Prob025_reduction/attempt_01/arch_advise.json
+A,3,Prob026_alwaysblock1,1,1,"{""query"": ""module comb let out_assign out_alwaysblock"", ""feature"": true}",3,True,False,raw/A/r3/Prob026_alwaysblock1/attempt_01/arch_advise.json
+A,3,Prob027_fadd,1,1,"{""feature"": true, ""query"": ""full adder""}",2,True,False,raw/A/r3/Prob027_fadd/attempt_01/arch_advise.json
+A,3,Prob029_m2014_q4g,1,1,"{""feature"": true, ""query"": ""module xnor xor""}",3,True,False,raw/A/r3/Prob029_m2014_q4g/attempt_01/arch_advise.json
+A,3,Prob030_popcount255,1,1,"{""query"": ""population count"", ""feature"": true, ""top"": 3}",1,True,False,raw/A/r3/Prob030_popcount255/attempt_01/arch_advise.json
+A,3,Prob030_popcount255,1,2,"{""query"": ""population count arch for loop in comb wire sum"", ""feature"": true}",3,True,False,raw/A/r3/Prob030_popcount255/attempt_01/arch_advise.json
+A,3,Prob031_dff,1,1,"{""query"": ""d flip flop module pipe_reg"", ""feature"": true}",3,True,False,raw/A/r3/Prob031_dff/attempt_01/arch_advise.json
+A,3,Prob032_vector0,1,1,"{""query"": ""module port syntax"", ""feature"": true}",3,True,False,raw/A/r3/Prob032_vector0/attempt_01/arch_advise.json
+A,3,Prob033_ece241_2014_q1c,1,1,"{""feature"": true, ""query"": ""two's complement overflow detection""}",3,True,False,raw/A/r3/Prob033_ece241_2014_q1c/attempt_01/arch_advise.json
+A,3,Prob034_dff8,2,1,"{""query"": ""pipe_reg init"", ""feature"": true}",1,True,False,raw/A/r3/Prob034_dff8/attempt_02/arch_advise.json
+A,3,Prob034_dff8,2,2,"{""query"": ""init clause pipe_reg init 0 power-up initial value"", ""feature"": true}",3,True,False,raw/A/r3/Prob034_dff8/attempt_02/arch_advise.json
+A,3,Prob035_count1to10,1,1,"{""query"": ""decade counter synchronous reset"", ""feature"": true}",3,True,False,raw/A/r3/Prob035_count1to10/attempt_01/arch_advise.json
+A,3,Prob036_ringer,1,1,"{""query"": ""module combinational outputs ringer motor vibrate_mode ring exclusive outputs"", ""feature"": true}",3,True,False,raw/A/r3/Prob036_ringer/attempt_01/arch_advise.json
+A,3,Prob037_review2015_count1k,1,1,"{""query"": ""parse_error"", ""feature"": false}",2,True,False,raw/A/r3/Prob037_review2015_count1k/attempt_01/arch_advise.json
+A,3,Prob038_count15,1,1,"{""query"": ""synchronous reset counter"", ""feature"": true}",3,True,False,raw/A/r3/Prob038_count15/attempt_01/arch_advise.json
+A,3,Prob038_count15,1,2,"{""query"": ""identifier reserved keyword escape port name reset"", ""feature"": true}",3,True,False,raw/A/r3/Prob038_count15/attempt_01/arch_advise.json
+A,3,Prob038_count15,1,3,"{""query"": ""quoted identifier port name escape identifier 'reset' arch"", ""feature"": true}",3,True,False,raw/A/r3/Prob038_count15/attempt_01/arch_advise.json
+A,3,Prob038_count15,1,4,"{""query"": ""use 'reset' as port name reserved keyword quoting"", ""feature"": false}",2,True,False,raw/A/r3/Prob038_count15/attempt_01/arch_advise.json
+A,3,Prob039_always_if,1,1,"{""query"": ""mux"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob039_always_if/attempt_01/arch_advise.json
+A,3,Prob040_count10,1,1,"{""feature"": true, ""query"": ""decade counter synchronous reset""}",3,True,False,raw/A/r3/Prob040_count10/attempt_01/arch_advise.json
+A,3,Prob041_dff8r,1,1,"{""query"": ""synchronous reset module"", ""feature"": true}",3,True,False,raw/A/r3/Prob041_dff8r/attempt_01/arch_advise.json
+A,3,Prob042_vector4,1,1,"{""query"": ""sign-extend replicate concat sign bit 24 copies"", ""feature"": true}",3,True,False,raw/A/r3/Prob042_vector4/attempt_01/arch_advise.json
+A,3,Prob043_vector5,1,1,"{""feature"": true, ""query"": ""pairwise comparisons module function""}",3,True,False,raw/A/r3/Prob043_vector5/attempt_01/arch_advise.json
+A,3,Prob044_vectorgates,1,1,"{""query"": ""bitwise OR logical OR invert vectors"", ""feature"": true}",3,True,False,raw/A/r3/Prob044_vectorgates/attempt_01/arch_advise.json
+A,3,Prob045_edgedetect2,1,1,"{""feature"": true, ""query"": ""edge detect pipe_reg seq prev sample output one-cycle delay"", ""top"": 5}",5,True,False,raw/A/r3/Prob045_edgedetect2/attempt_01/arch_advise.json
+A,3,Prob047_dff8ar,1,1,"{""query"": ""module seq pipe_reg Reset Async"", ""feature"": true}",3,True,False,raw/A/r3/Prob047_dff8ar/attempt_01/arch_advise.json
+A,3,Prob048_m2014_q4c,1,1,"{""query"": ""d flip flop synchronous reset"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob048_m2014_q4c/attempt_01/arch_advise.json
+A,3,Prob048_m2014_q4c,2,1,"{""feature"": true, ""query"": ""synchronous reset""}",3,True,False,raw/A/r3/Prob048_m2014_q4c/attempt_02/arch_advise.json
+A,3,Prob049_m2014_q4b,1,1,"{""feature"": true, ""query"": ""async reset dff""}",3,True,False,raw/A/r3/Prob049_m2014_q4b/attempt_01/arch_advise.json
+A,3,Prob050_kmap1,1,1,"{""query"": ""module"", ""feature"": true}",3,True,False,raw/A/r3/Prob050_kmap1/attempt_01/arch_advise.json
+A,3,Prob051_gates4,1,1,"{""feature"": true, ""query"": ""module combinational 4-input AND OR XOR""}",3,True,False,raw/A/r3/Prob051_gates4/attempt_01/arch_advise.json
+A,3,Prob052_gates100,1,1,"{""feature"": true, ""query"": ""multi-input AND OR XOR reduction""}",3,True,False,raw/A/r3/Prob052_gates100/attempt_01/arch_advise.json
+A,3,Prob053_m2014_q4d,1,1,"{""query"": ""D flip-flop XOR feedback"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r3/Prob053_m2014_q4d/attempt_01/arch_advise.json
+A,3,Prob053_m2014_q4d,2,1,"{""query"": ""D flip-flop XOR"", ""feature"": true}",3,True,False,raw/A/r3/Prob053_m2014_q4d/attempt_02/arch_advise.json
+A,3,Prob054_edgedetect,1,1,"{""feature"": true, ""query"": ""edge detect 0 to 1 per-bit output one-cycle-late""}",3,True,False,raw/A/r3/Prob054_edgedetect/attempt_01/arch_advise.json
+A,3,Prob055_conditional,1,1,"{""query"": ""min of four unsigned values"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob055_conditional/attempt_01/arch_advise.json
+A,3,Prob056_ece241_2013_q7,1,1,"{""feature"": true, ""query"": ""JK flip-flop""}",3,True,False,raw/A/r3/Prob056_ece241_2013_q7/attempt_01/arch_advise.json
+A,3,Prob057_kmap2,1,1,"{""feature"": true, ""query"": ""karnaugh map""}",1,True,False,raw/A/r3/Prob057_kmap2/attempt_01/arch_advise.json
+A,3,Prob058_alwaysblock2,1,1,"{""query"": ""module comb seq assign xor assign comb seq xor"", ""feature"": true}",3,True,False,raw/A/r3/Prob058_alwaysblock2/attempt_01/arch_advise.json
+A,3,Prob059_wire4,1,1,"{""query"": ""module"", ""feature"": true}",3,True,False,raw/A/r3/Prob059_wire4/attempt_01/arch_advise.json
+A,3,Prob060_m2014_q4k,1,1,"{""query"": ""synchronous reset module shift register"", ""feature"": true}",3,True,False,raw/A/r3/Prob060_m2014_q4k/attempt_01/arch_advise.json
+A,3,Prob061_2014_q4a,1,1,"{""query"": ""module pipe_reg ports"", ""feature"": true}",3,True,False,raw/A/r3/Prob061_2014_q4a/attempt_01/arch_advise.json
+A,3,Prob062_bugs_mux2,1,1,"{""query"": ""mux"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob062_bugs_mux2/attempt_01/arch_advise.json
+A,3,Prob062_bugs_mux2,2,1,"{""feature"": true, ""query"": ""mux sel replication {8{sel}}""}",3,True,False,raw/A/r3/Prob062_bugs_mux2/attempt_02/arch_advise.json
+A,3,Prob062_bugs_mux2,3,1,"{""query"": ""mux output width"", ""feature"": true}",3,True,False,raw/A/r3/Prob062_bugs_mux2/attempt_03/arch_advise.json
+A,3,Prob062_bugs_mux2,4,1,"{""feature"": true, ""query"": ""replicate sel mux sel_mask {8{sel}}""}",3,True,False,raw/A/r3/Prob062_bugs_mux2/attempt_04/arch_advise.json
+A,3,Prob063_review2015_shiftcount,1,1,"{""feature"": true, ""query"": ""shift register down counter""}",3,True,False,raw/A/r3/Prob063_review2015_shiftcount/attempt_01/arch_advise.json
+A,3,Prob063_review2015_shiftcount,2,1,"{""query"": ""pipe_reg output latency"", ""feature"": true}",3,True,False,raw/A/r3/Prob063_review2015_shiftcount/attempt_02/arch_advise.json
+A,3,Prob063_review2015_shiftcount,3,1,"{""query"": ""reset initial value"", ""feature"": true}",3,True,False,raw/A/r3/Prob063_review2015_shiftcount/attempt_03/arch_advise.json
+A,3,Prob063_review2015_shiftcount,4,1,"{""feature"": true, ""query"": ""shift register down counter""}",3,True,False,raw/A/r3/Prob063_review2015_shiftcount/attempt_04/arch_advise.json
+A,3,Prob064_vector3,1,1,"{""feature"": true, ""query"": ""concatenate inputs split into outputs module combinational 8-bit outputs""}",3,True,False,raw/A/r3/Prob064_vector3/attempt_01/arch_advise.json
+A,3,Prob064_vector3,1,2,"{""query"": ""unexpected `let` in statement/expression"", ""feature"": false}",3,True,False,raw/A/r3/Prob064_vector3/attempt_01/arch_advise.json
+A,3,Prob065_7420,1,1,"{""query"": ""7420 4-input NAND"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r3/Prob065_7420/attempt_01/arch_advise.json
+A,3,Prob066_edgecapture,1,1,"{""query"": ""module seq reg pipe_reg synchronous reset"", ""feature"": true}",3,True,False,raw/A/r3/Prob066_edgecapture/attempt_01/arch_advise.json
+A,3,Prob066_edgecapture,4,1,"{""feature"": true, ""query"": ""falling edge capture vector 1->0""}",3,True,False,raw/A/r3/Prob066_edgecapture/attempt_04/arch_advise.json
+A,3,Prob066_edgecapture,5,1,"{""feature"": true, ""query"": ""falling edge capture prev_in synchronous reset init""}",3,True,False,raw/A/r3/Prob066_edgecapture/attempt_05/arch_advise.json
+A,3,Prob067_countslow,1,1,"{""query"": ""synchronous reset module seq"", ""feature"": true}",3,True,False,raw/A/r3/Prob067_countslow/attempt_01/arch_advise.json
+A,3,Prob069_truthtable1,1,1,"{""feature"": true, ""query"": ""combinational module comb let Boolean operators""}",3,True,False,raw/A/r3/Prob069_truthtable1/attempt_01/arch_advise.json
+A,3,Prob070_ece241_2013_q2,2,1,"{""feature"": true, ""query"": ""product of sums minimization""}",3,True,False,raw/A/r3/Prob070_ece241_2013_q2/attempt_02/arch_advise.json
+A,3,Prob070_ece241_2013_q2,3,1,"{""query"": ""product-of-sums minimize"", ""feature"": true}",3,True,False,raw/A/r3/Prob070_ece241_2013_q2/attempt_03/arch_advise.json
+A,3,Prob070_ece241_2013_q2,4,1,"{""query"": ""product-of-sums minimize"", ""feature"": true}",3,True,False,raw/A/r3/Prob070_ece241_2013_q2/attempt_04/arch_advise.json
+A,3,Prob070_ece241_2013_q2,5,1,"{""query"": ""TopModule SOP POS don't-care"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r3/Prob070_ece241_2013_q2/attempt_05/arch_advise.json
+A,3,Prob071_always_casez,1,1,"{""query"": ""priority encoder"", ""feature"": true, ""top"": 3}",1,True,False,raw/A/r3/Prob071_always_casez/attempt_01/arch_advise.json
+A,3,Prob072_thermostat,1,1,"{""feature"": true, ""query"": ""thermostat heater aircon fan mode too_cold too_hot fan_on""}",0,False,False,raw/A/r3/Prob072_thermostat/attempt_01/arch_advise.json
+A,3,Prob073_dff16e,1,1,"{""query"": ""synchronous reset"", ""feature"": true}",3,True,False,raw/A/r3/Prob073_dff16e/attempt_01/arch_advise.json
+A,3,Prob074_ece241_2014_q4,1,1,"{""query"": ""reg initialization default value Arch reg = 0"", ""feature"": false}",3,True,False,raw/A/r3/Prob074_ece241_2014_q4/attempt_01/arch_advise.json
+A,3,Prob075_counter_2bc,1,1,"{""feature"": true, ""query"": ""saturating counter""}",3,True,False,raw/A/r3/Prob075_counter_2bc/attempt_01/arch_advise.json
+A,3,Prob076_always_case,1,1,"{""feature"": true, ""query"": ""multiplexer match sel mux 6-to-1""}",3,True,False,raw/A/r3/Prob076_always_case/attempt_01/arch_advise.json
+A,3,Prob078_dualedge,1,1,"{""feature"": true, ""query"": ""dual-edge flip flop""}",3,True,False,raw/A/r3/Prob078_dualedge/attempt_01/arch_advise.json
+A,3,Prob079_fsm3onehot,1,1,"{""query"": ""one-hot fsm"", ""feature"": true}",3,True,False,raw/A/r3/Prob079_fsm3onehot/attempt_01/arch_advise.json
+A,3,Prob080_timer,1,1,"{""query"": ""down-counter load decrement hold at zero timer"", ""feature"": true}",3,True,False,raw/A/r3/Prob080_timer/attempt_01/arch_advise.json
+A,3,Prob081_7458,1,1,"{""query"": ""AND OR 7458"", ""feature"": true}",3,True,False,raw/A/r3/Prob081_7458/attempt_01/arch_advise.json
+A,3,Prob082_lfsr32,1,1,"{""query"": ""galois lfsr"", ""feature"": true}",0,False,False,raw/A/r3/Prob082_lfsr32/attempt_01/arch_advise.json
+A,3,Prob083_mt2015_q4b,1,1,"{""feature"": true, ""query"": ""xnor equality""}",3,True,False,raw/A/r3/Prob083_mt2015_q4b/attempt_01/arch_advise.json
+A,3,Prob084_ece241_2013_q12,1,1,"{""query"": ""shift register mux 8x1"", ""feature"": true}",3,True,False,raw/A/r3/Prob084_ece241_2013_q12/attempt_01/arch_advise.json
+A,3,Prob084_ece241_2013_q12,1,2,"{""query"": ""parse_error""}",3,True,False,raw/A/r3/Prob084_ece241_2013_q12/attempt_01/arch_advise.json
+A,3,Prob085_shift4,1,1,"{""query"": ""Reset<Async> shift register seq pipe_reg"", ""feature"": true}",3,True,False,raw/A/r3/Prob085_shift4/attempt_01/arch_advise.json
+A,3,Prob086_lfsr5,1,1,"{""query"": ""Galois LFSR taps 5 3"", ""feature"": true, ""top"": 3}",1,True,False,raw/A/r3/Prob086_lfsr5/attempt_01/arch_advise.json
+A,3,Prob087_gates,1,1,"{""feature"": true, ""query"": ""module""}",3,True,False,raw/A/r3/Prob087_gates/attempt_01/arch_advise.json
+A,3,Prob089_ece241_2014_q5a,1,1,"{""query"": ""serial two's complement LSB-first Moore"", ""feature"": true}",3,True,False,raw/A/r3/Prob089_ece241_2014_q5a/attempt_01/arch_advise.json
+A,3,Prob090_circuit1,1,1,"{""feature"": true, ""query"": ""and gate""}",3,True,False,raw/A/r3/Prob090_circuit1/attempt_01/arch_advise.json
+A,3,Prob091_2012_q2b,1,1,"{""query"": ""one-hot next-state logic Y1 Y3"", ""feature"": true}",3,True,False,raw/A/r3/Prob091_2012_q2b/attempt_01/arch_advise.json
+A,3,Prob092_gatesv100,1,1,"{""query"": ""neighbor wraparound XOR bit shift onehot"", ""feature"": true}",3,True,False,raw/A/r3/Prob092_gatesv100/attempt_01/arch_advise.json
+A,3,Prob093_ece241_2014_q3,1,1,"{""query"": ""multiplexer"", ""feature"": true}",3,True,False,raw/A/r3/Prob093_ece241_2014_q3/attempt_01/arch_advise.json
+A,3,Prob093_ece241_2014_q3,3,1,"{""feature"": true, ""query"": ""4-to-1 multiplexer input ordering ab mapping gray vs binary""}",3,True,False,raw/A/r3/Prob093_ece241_2014_q3/attempt_03/arch_advise.json
+A,3,Prob093_ece241_2014_q3,5,1,"{""feature"": true, ""query"": ""4-to-1 multiplexer input ordering binary gray""}",3,True,False,raw/A/r3/Prob093_ece241_2014_q3/attempt_05/arch_advise.json
+A,3,Prob094_gatesv,1,1,"{""query"": ""module combinational neighbors"", ""feature"": true}",3,True,False,raw/A/r3/Prob094_gatesv/attempt_01/arch_advise.json
+A,3,Prob095_review2015_fsmshift,1,1,"{""query"": ""synchronous reset fsm"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob095_review2015_fsmshift/attempt_01/arch_advise.json
+A,3,Prob096_review2015_fsmseq,1,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r3/Prob096_review2015_fsmseq/attempt_01/arch_advise.json
+A,3,Prob097_mux9to1v,1,1,"{""query"": ""multiplexer"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob097_mux9to1v/attempt_01/arch_advise.json
+A,3,Prob098_circuit7,1,1,"{""query"": ""two-sample nand"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob098_circuit7/attempt_01/arch_advise.json
+A,3,Prob098_circuit7,2,1,"{""feature"": true, ""query"": ""two-sample NAND""}",3,True,False,raw/A/r3/Prob098_circuit7/attempt_02/arch_advise.json
+A,3,Prob098_circuit7,4,1,"{""feature"": true, ""query"": ""two-sample NAND""}",3,True,False,raw/A/r3/Prob098_circuit7/attempt_04/arch_advise.json
+A,3,Prob099_m2014_q6c,1,1,"{""query"": ""one-hot next state logic"", ""feature"": true}",3,True,False,raw/A/r3/Prob099_m2014_q6c/attempt_01/arch_advise.json
+A,3,Prob099_m2014_q6c,2,1,"{""query"": ""one-hot"", ""feature"": true}",3,True,False,raw/A/r3/Prob099_m2014_q6c/attempt_02/arch_advise.json
+A,3,Prob099_m2014_q6c,3,1,"{""query"": ""one-hot next-state y[1] y[3]"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob099_m2014_q6c/attempt_03/arch_advise.json
+A,3,Prob099_m2014_q6c,5,1,"{""query"": ""one-hot next state"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r3/Prob099_m2014_q6c/attempt_05/arch_advise.json
+A,3,Prob100_fsm3comb,1,1,"{""feature"": true, ""query"": ""moore fsm""}",3,True,False,raw/A/r3/Prob100_fsm3comb/attempt_01/arch_advise.json
+A,3,Prob100_fsm3comb,1,2,"{""query"": ""unexpected token expected identifier found =>"", ""feature"": false}",3,True,False,raw/A/r3/Prob100_fsm3comb/attempt_01/arch_advise.json
+A,3,Prob101_circuit4,1,1,"{""query"": ""combinational OR b c module"", ""feature"": true}",3,True,False,raw/A/r3/Prob101_circuit4/attempt_01/arch_advise.json
+A,3,Prob104_mt2015_muxdff,1,1,"{""feature"": true, ""query"": ""mux flipflop""}",3,True,False,raw/A/r3/Prob104_mt2015_muxdff/attempt_01/arch_advise.json
+A,3,Prob104_mt2015_muxdff,1,2,"{""query"": ""parse_error"", ""feature"": false}",3,True,False,raw/A/r3/Prob104_mt2015_muxdff/attempt_01/arch_advise.json
+A,3,Prob104_mt2015_muxdff,2,1,"{""query"": ""reg init reset none"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r3/Prob104_mt2015_muxdff/attempt_02/arch_advise.json
+A,3,Prob105_rotate100,1,1,"{""query"": ""rotator rotate left right 100 bits"", ""feature"": true}",3,True,False,raw/A/r3/Prob105_rotate100/attempt_01/arch_advise.json
+A,3,Prob105_rotate100,1,2,"{""query"": ""unexpected `let` in statement/expression""}",3,True,False,raw/A/r3/Prob105_rotate100/attempt_01/arch_advise.json
+A,3,Prob106_always_nolatches,1,1,"{""query"": ""ps/2 scancode"", ""feature"": true}",0,False,False,raw/A/r3/Prob106_always_nolatches/attempt_01/arch_advise.json
+A,3,Prob108_rule90,1,1,"{""query"": ""rule90 shift xor 512"", ""feature"": true}",3,True,False,raw/A/r3/Prob108_rule90/attempt_01/arch_advise.json
+A,3,Prob109_fsm1,1,1,"{""query"": ""fsm Reset<Async> Moore"", ""feature"": true}",3,True,False,raw/A/r3/Prob109_fsm1/attempt_01/arch_advise.json
+A,3,Prob110_fsm2,1,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r3/Prob110_fsm2/attempt_01/arch_advise.json
+A,3,Prob111_fsm2s,1,1,"{""feature"": true, ""query"": ""fsm""}",3,True,False,raw/A/r3/Prob111_fsm2s/attempt_01/arch_advise.json
+A,3,Prob112_always_case2,1,1,"{""feature"": true, ""query"": ""priority encoder""}",3,True,False,raw/A/r3/Prob112_always_case2/attempt_01/arch_advise.json
+A,3,Prob113_2012_q1g,1,1,"{""feature"": true, ""query"": ""combinational module boolean expression karnaugh""}",3,True,False,raw/A/r3/Prob113_2012_q1g/attempt_01/arch_advise.json
+A,3,Prob113_2012_q1g,2,1,"{""query"": ""module combinational logic kmap"", ""feature"": true}",3,True,False,raw/A/r3/Prob113_2012_q1g/attempt_02/arch_advise.json
+A,3,Prob114_bugs_case,1,1,"{""query"": ""match keyword code keyboard scancode mapping"", ""feature"": true}",3,True,False,raw/A/r3/Prob114_bugs_case/attempt_01/arch_advise.json
+A,3,Prob115_shift18,1,1,"{""query"": ""arithmetic shift register amount left right 1 8"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob115_shift18/attempt_01/arch_advise.json
+A,3,Prob116_m2014_q3,1,1,"{""feature"": true, ""query"": ""karnaugh map boolean simplification module combinational logic""}",3,True,False,raw/A/r3/Prob116_m2014_q3/attempt_01/arch_advise.json
+A,3,Prob116_m2014_q3,2,1,"{""query"": ""kmap"", ""feature"": true}",3,True,False,raw/A/r3/Prob116_m2014_q3/attempt_02/arch_advise.json
+A,3,Prob116_m2014_q3,3,1,"{""query"": ""kmap"", ""feature"": true}",3,True,False,raw/A/r3/Prob116_m2014_q3/attempt_03/arch_advise.json
+A,3,Prob117_circuit9,1,1,"{""query"": ""sample on falling edge a; use falling-edge sample as control for rising-edge update"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob117_circuit9/attempt_01/arch_advise.json
+A,3,Prob117_circuit9,2,1,"{""query"": ""pipe_reg falling seq sampling a"", ""feature"": false}",3,True,False,raw/A/r3/Prob117_circuit9/attempt_02/arch_advise.json
+A,3,Prob117_circuit9,4,1,"{""query"": ""sample falling edge"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob117_circuit9/attempt_04/arch_advise.json
+A,3,Prob117_circuit9,5,1,"{""query"": ""seq prev_a ordering"", ""feature"": false}",3,True,False,raw/A/r3/Prob117_circuit9/attempt_05/arch_advise.json
+A,3,Prob118_history_shift,1,1,"{""query"": ""history shift misprediction rollback predict_valid train_mispredicted train_history train_taken"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob118_history_shift/attempt_01/arch_advise.json
+A,3,Prob118_history_shift,2,1,"{""query"": ""indefinite width"", ""feature"": false}",0,False,False,raw/A/r3/Prob118_history_shift/attempt_02/arch_advise.json
+A,3,Prob118_history_shift,2,2,"{""query"": ""Concatenation operand has indefinite width"", ""feature"": false}",0,False,False,raw/A/r3/Prob118_history_shift/attempt_02/arch_advise.json
+A,3,Prob118_history_shift,2,3,"{""query"": ""concat"", ""feature"": true}",2,True,False,raw/A/r3/Prob118_history_shift/attempt_02/arch_advise.json
+A,3,Prob119_fsm3,1,1,"{""query"": ""fsm Moore state machine reset asynchronous feature"", ""feature"": true}",3,True,False,raw/A/r3/Prob119_fsm3/attempt_01/arch_advise.json
+A,3,Prob120_fsm3s,1,1,"{""query"": ""fsm synchronous reset"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob120_fsm3s/attempt_01/arch_advise.json
+A,3,Prob122_kmap4,1,1,"{""query"": ""xor"", ""feature"": true}",3,True,False,raw/A/r3/Prob122_kmap4/attempt_01/arch_advise.json
+A,3,Prob123_bugs_addsubz,1,1,"{""query"": ""adder subtract zero flag"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob123_bugs_addsubz/attempt_01/arch_advise.json
+A,3,Prob125_kmap3,1,1,"{""feature"": true, ""query"": ""module""}",3,True,False,raw/A/r3/Prob125_kmap3/attempt_01/arch_advise.json
+A,3,Prob126_circuit6,1,1,"{""feature"": true, ""query"": ""match expression""}",2,True,False,raw/A/r3/Prob126_circuit6/attempt_01/arch_advise.json
+A,3,Prob127_lemmings1,1,1,"{""feature"": true, ""query"": ""fsm reset async""}",3,True,False,raw/A/r3/Prob127_lemmings1/attempt_01/arch_advise.json
+A,3,Prob127_lemmings1,4,1,"{""feature"": true, ""query"": ""fsm"", ""top"": 3}",3,True,False,raw/A/r3/Prob127_lemmings1/attempt_04/arch_advise.json
+A,3,Prob128_fsm_ps2,1,1,"{""query"": ""ps/2 message boundary in[3]"", ""feature"": true}",3,True,False,raw/A/r3/Prob128_fsm_ps2/attempt_01/arch_advise.json
+A,3,Prob128_fsm_ps2,2,1,"{""query"": ""ps2 fsm in[3] Icarus elaboration"", ""feature"": false}",3,True,False,raw/A/r3/Prob128_fsm_ps2/attempt_02/arch_advise.json
+A,3,Prob128_fsm_ps2,3,1,"{""query"": ""ps2 fsm in[3]"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r3/Prob128_fsm_ps2/attempt_03/arch_advise.json
+A,3,Prob128_fsm_ps2,4,1,"{""feature"": true, ""query"": ""ps2 in[3] message boundary three bytes""}",3,True,False,raw/A/r3/Prob128_fsm_ps2/attempt_04/arch_advise.json
+A,3,Prob130_circuit5,1,1,"{""feature"": true, ""query"": ""match mux selection casing multiplexer""}",3,True,False,raw/A/r3/Prob130_circuit5/attempt_01/arch_advise.json
+A,3,Prob131_mt2015_q4,1,1,"{""feature"": true, ""query"": ""module inst wire""}",3,True,False,raw/A/r3/Prob131_mt2015_q4/attempt_01/arch_advise.json
+A,3,Prob132_always_if2,1,1,"{""query"": ""inferred latch always @(*)"", ""feature"": true}",3,True,False,raw/A/r3/Prob132_always_if2/attempt_01/arch_advise.json
+A,3,Prob133_2014_q3fsm,1,1,"{""query"": ""parse_error"", ""feature"": false}",3,True,False,raw/A/r3/Prob133_2014_q3fsm/attempt_01/arch_advise.json
+A,3,Prob133_2014_q3fsm,1,2,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r3/Prob133_2014_q3fsm/attempt_01/arch_advise.json
+A,3,Prob133_2014_q3fsm,2,1,"{""feature"": true, ""query"": ""fsm shift register""}",3,True,False,raw/A/r3/Prob133_2014_q3fsm/attempt_02/arch_advise.json
+A,3,Prob133_2014_q3fsm,3,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r3/Prob133_2014_q3fsm/attempt_03/arch_advise.json
+A,3,Prob133_2014_q3fsm,4,1,"{""query"": ""fsm scheduling"", ""feature"": true}",3,True,False,raw/A/r3/Prob133_2014_q3fsm/attempt_04/arch_advise.json
+A,3,Prob134_2014_q3c,1,1,"{""query"": ""fsm next state logic"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob134_2014_q3c/attempt_01/arch_advise.json
+A,3,Prob135_m2014_q6b,1,1,"{""query"": ""fsm next-state logic y[1]"", ""feature"": true}",3,True,False,raw/A/r3/Prob135_m2014_q6b/attempt_01/arch_advise.json
+A,3,Prob135_m2014_q6b,2,1,"{""feature"": true, ""query"": ""next-state y[1] fsm""}",3,True,False,raw/A/r3/Prob135_m2014_q6b/attempt_02/arch_advise.json
+A,3,Prob136_m2014_q6,1,1,"{""feature"": true, ""query"": ""fsm""}",3,True,False,raw/A/r3/Prob136_m2014_q6/attempt_01/arch_advise.json
+A,3,Prob136_m2014_q6,2,1,"{""query"": ""fsm output timing"", ""feature"": true}",3,True,False,raw/A/r3/Prob136_m2014_q6/attempt_02/arch_advise.json
+A,3,Prob136_m2014_q6,3,1,"{""feature"": true, ""query"": ""Moore output current state vs next_state""}",3,True,False,raw/A/r3/Prob136_m2014_q6/attempt_03/arch_advise.json
+A,3,Prob136_m2014_q6,5,1,"{""query"": ""Moore output z state_r pipe_reg seq"", ""feature"": false}",3,True,False,raw/A/r3/Prob136_m2014_q6/attempt_05/arch_advise.json
+A,3,Prob136_m2014_q6,5,2,"{""query"": ""Moore output"", ""feature"": true}",3,True,False,raw/A/r3/Prob136_m2014_q6/attempt_05/arch_advise.json
+A,3,Prob137_fsm_serial,1,1,"{""query"": ""serial start stop bit fsm"", ""feature"": true}",3,True,False,raw/A/r3/Prob137_fsm_serial/attempt_01/arch_advise.json
+A,3,Prob137_fsm_serial,2,1,"{""feature"": true, ""query"": ""fsm serial start stop receiver""}",3,True,False,raw/A/r3/Prob137_fsm_serial/attempt_02/arch_advise.json
+A,3,Prob138_2012_q2fsm,1,1,"{""query"": ""fsm synchronous reset"", ""feature"": true}",3,True,False,raw/A/r3/Prob138_2012_q2fsm/attempt_01/arch_advise.json
+A,3,Prob139_2013_q2bfsm,1,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r3/Prob139_2013_q2bfsm/attempt_01/arch_advise.json
+A,3,Prob139_2013_q2bfsm,2,1,"{""feature"": true, ""query"": ""fsm""}",3,True,False,raw/A/r3/Prob139_2013_q2bfsm/attempt_02/arch_advise.json
+A,3,Prob139_2013_q2bfsm,3,1,"{""feature"": true, ""query"": ""fsm sequence detect x 1,0,1 y two cycles g pulse f after reset deassertion""}",3,True,False,raw/A/r3/Prob139_2013_q2bfsm/attempt_03/arch_advise.json
+A,3,Prob139_2013_q2bfsm,4,1,"{""query"": ""y monitor two cycles sequence detect fsm"", ""feature"": true}",3,True,False,raw/A/r3/Prob139_2013_q2bfsm/attempt_04/arch_advise.json
+A,3,Prob139_2013_q2bfsm,5,1,"{""query"": ""sequence detect x 1 0 1 y monitor"", ""feature"": true}",3,True,False,raw/A/r3/Prob139_2013_q2bfsm/attempt_05/arch_advise.json
+A,3,Prob140_fsm_hdlc,1,1,"{""query"": ""hdlc flag bit-stuffing fsm"", ""feature"": true, ""top"": 3}",3,True,False,raw/A/r3/Prob140_fsm_hdlc/attempt_01/arch_advise.json
+A,3,Prob140_fsm_hdlc,2,1,"{""feature"": true, ""query"": ""HDLC bit stuffing flag 01111110 disc stuffed zero counter""}",3,True,False,raw/A/r3/Prob140_fsm_hdlc/attempt_02/arch_advise.json
+A,3,Prob141_count_clock,1,1,"{""feature"": true, ""query"": ""12-hour clock BCD pm hh mm ss"", ""top"": 3}",3,True,False,raw/A/r3/Prob141_count_clock/attempt_01/arch_advise.json
+A,3,Prob142_lemmings2,1,1,"{""query"": ""fsm moore lemmings"", ""feature"": true}",3,True,False,raw/A/r3/Prob142_lemmings2/attempt_01/arch_advise.json
+A,3,Prob143_fsm_onehot,1,1,"{""query"": ""fsm onehot"", ""feature"": true}",3,True,False,raw/A/r3/Prob143_fsm_onehot/attempt_01/arch_advise.json
+A,3,Prob144_conwaylife,1,1,"{""feature"": true, ""query"": ""game of life torus 16x16""}",3,True,False,raw/A/r3/Prob144_conwaylife/attempt_01/arch_advise.json
+A,3,Prob144_conwaylife,2,1,"{""query"": ""conway torus"", ""feature"": true}",1,True,False,raw/A/r3/Prob144_conwaylife/attempt_02/arch_advise.json
+A,3,Prob145_circuit8,1,1,"{""query"": ""level-sensitive latch transparent when clock high"", ""feature"": true}",3,True,False,raw/A/r3/Prob145_circuit8/attempt_01/arch_advise.json
+A,3,Prob146_fsm_serialdata,1,1,"{""feature"": true, ""query"": ""fsm serial start stop bit framing""}",3,True,False,raw/A/r3/Prob146_fsm_serialdata/attempt_01/arch_advise.json
+A,3,Prob147_circuit10,1,1,"{""query"": ""pipe_reg"", ""feature"": true}",2,True,False,raw/A/r3/Prob147_circuit10/attempt_01/arch_advise.json
+A,3,Prob148_2013_q2afsm,1,1,"{""feature"": true, ""query"": ""fsm module comb seq""}",3,True,False,raw/A/r3/Prob148_2013_q2afsm/attempt_01/arch_advise.json
+A,3,Prob148_2013_q2afsm,2,1,"{""query"": ""Unable to assign to unresolved wires"", ""feature"": false}",3,True,False,raw/A/r3/Prob148_2013_q2afsm/attempt_02/arch_advise.json
+A,3,Prob149_ece241_2013_q4,2,1,"{""query"": ""sensors flow reset"", ""feature"": true}",3,True,False,raw/A/r3/Prob149_ece241_2013_q4/attempt_02/arch_advise.json
+A,3,Prob149_ece241_2013_q4,3,1,"{""query"": ""sensor change previous level"", ""feature"": true}",3,True,False,raw/A/r3/Prob149_ece241_2013_q4/attempt_03/arch_advise.json
+A,3,Prob149_ece241_2013_q4,5,1,"{""query"": ""pipe_reg reset"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r3/Prob149_ece241_2013_q4/attempt_05/arch_advise.json
+A,3,Prob150_review2015_fsmonehot,1,1,"{""feature"": true, ""query"": ""one-hot fsm next state equations""}",3,True,False,raw/A/r3/Prob150_review2015_fsmonehot/attempt_01/arch_advise.json
+A,3,Prob150_review2015_fsmonehot,2,1,"{""query"": ""one-hot fsm wait ack next"", ""feature"": true}",3,True,False,raw/A/r3/Prob150_review2015_fsmonehot/attempt_02/arch_advise.json
+A,3,Prob151_review2015_fsm,1,1,"{""query"": ""fsm"", ""feature"": true}",3,True,False,raw/A/r3/Prob151_review2015_fsm/attempt_01/arch_advise.json
+A,3,Prob152_lemmings3,1,1,"{""query"": ""fsm dig fall bump precedence"", ""feature"": true}",3,True,False,raw/A/r3/Prob152_lemmings3/attempt_01/arch_advise.json
+A,3,Prob153_gshare,1,1,"{""query"": ""gshare branch predictor"", ""feature"": true}",1,True,False,raw/A/r3/Prob153_gshare/attempt_01/arch_advise.json
+A,3,Prob153_gshare,2,1,"{""query"": ""gshare"", ""feature"": true}",2,True,False,raw/A/r3/Prob153_gshare/attempt_02/arch_advise.json
+A,3,Prob153_gshare,3,1,"{""feature"": true, ""query"": ""gshare history LSB MSB""}",3,True,False,raw/A/r3/Prob153_gshare/attempt_03/arch_advise.json
+A,3,Prob153_gshare,4,1,"{""query"": ""gshare predictor pht global history"", ""feature"": true}",3,True,False,raw/A/r3/Prob153_gshare/attempt_04/arch_advise.json
+A,3,Prob153_gshare,4,2,"{""query"": ""indefinite width concatenation ternary"", ""feature"": false}",0,False,False,raw/A/r3/Prob153_gshare/attempt_04/arch_advise.json
+A,3,Prob153_gshare,5,1,"{""query"": ""gshare predictor"", ""feature"": true}",2,True,False,raw/A/r3/Prob153_gshare/attempt_05/arch_advise.json
+A,3,Prob154_fsm_ps2data,1,1,"{""query"": ""fsm"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r3/Prob154_fsm_ps2data/attempt_01/arch_advise.json
+A,3,Prob154_fsm_ps2data,2,1,"{""feature"": true, ""query"": ""fsm message boundary synchronous reset""}",3,True,False,raw/A/r3/Prob154_fsm_ps2data/attempt_02/arch_advise.json
+A,3,Prob154_fsm_ps2data,3,1,"{""query"": ""fsm message boundary synchronous reset"", ""feature"": true}",3,True,False,raw/A/r3/Prob154_fsm_ps2data/attempt_03/arch_advise.json
+A,3,Prob155_lemmings4,3,1,"{""query"": ""lemming fall splat 20"", ""feature"": true}",3,True,False,raw/A/r3/Prob155_lemmings4/attempt_03/arch_advise.json
+A,3,Prob155_lemmings4,5,1,"{""feature"": true, ""query"": ""lemming fall splat cycles""}",3,True,False,raw/A/r3/Prob155_lemmings4/attempt_05/arch_advise.json
+A,3,Prob156_review2015_fancytimer,1,1,"{""query"": ""fsm serial pattern 1101 shift in 4 bits timer 1000 cycles delay[3:0]"", ""feature"": true}",3,True,False,raw/A/r3/Prob156_review2015_fancytimer/attempt_01/arch_advise.json
+A,3,Prob156_review2015_fancytimer,2,1,"{""query"": ""serial timer fsm"", ""feature"": true}",3,True,False,raw/A/r3/Prob156_review2015_fancytimer/attempt_02/arch_advise.json
+A,3,Prob156_review2015_fancytimer,3,1,"{""query"": ""fsm timer pattern 1101 shift-in 4 bits delay 1000 cycles feature=true"", ""feature"": true, ""top"": 5}",5,True,False,raw/A/r3/Prob156_review2015_fancytimer/attempt_03/arch_advise.json
+A,3,Prob156_review2015_fancytimer,4,1,"{""query"": ""fsm serial pattern 1101 delay"", ""feature"": true}",3,True,False,raw/A/r3/Prob156_review2015_fancytimer/attempt_04/arch_advise.json

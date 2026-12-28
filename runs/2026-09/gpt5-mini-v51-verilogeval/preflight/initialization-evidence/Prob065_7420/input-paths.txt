@@ -1,0 +1,8 @@
+tb.stim1.p1a=0|tb.p1a=0
+tb.stim1.p1b=0|tb.p1b=0
+tb.stim1.p1c=0|tb.p1c=0
+tb.stim1.p1d=0|tb.p1d=0
+tb.stim1.p2a=0|tb.p2a=0
+tb.stim1.p2b=0|tb.p2b=0
+tb.stim1.p2c=0|tb.p2c=0
+tb.stim1.p2d=0|tb.p2d=0
